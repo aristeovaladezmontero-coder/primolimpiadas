@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Primolimpiadas 2027</title>
+<meta property="og:title" content="¿Listos, familia Montero?">
+<meta property="og:description" content="Primolimpiadas de Año Nuevo: mira el conteo y la dinámica.">
 <script>
 /* ============================================================
    CONFIGURACIÓN DE FIREBASE
@@ -12,7 +14,15 @@
    Para que entren los celulares, pega aquí tu firebaseConfig:
    const CONFIG = { apiKey:"...", authDomain:"...", databaseURL:"...", projectId:"...", appId:"..." };
    ============================================================ */
-const CONFIG = null;
+const CONFIG = {
+  apiKey: "AIzaSyBtkON_uXFRItjuug4GVkH6ScQooEF80W0",
+  authDomain: "primolimpiadas.firebaseapp.com",
+  databaseURL: "https://primolimpiadas-default-rtdb.firebaseio.com",
+  projectId: "primolimpiadas",
+  storageBucket: "primolimpiadas.firebasestorage.app",
+  messagingSenderId: "661758994003",
+  appId: "1:661758994003:web:d80b23ce8b23ca89c7c8a6"
+};
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -102,6 +112,36 @@ body.vcel{background:var(--rosa)}
 .aviso .disp{font-size:44px;display:block;color:var(--amar)}
 .aviso.si{background:#00746c}.aviso.no{background:var(--tinta)}
 
+/* ---------- PÁGINA DE ESPERA ---------- */
+html.vesp{font-size:clamp(16px,1.45vw,30px);scroll-behavior:smooth}html.vesp,html.vesp body{height:auto}html.vesp body{background:var(--rosa);color:#fff;overflow-x:clip}
+.es section{padding:clamp(40px,3.4rem,90px) max(20px,6vw);position:relative}
+.es h2{font-size:2.3rem;margin-bottom:1.6rem}
+.es .hero{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,22rem);gap:2.5rem;align-items:center;padding-top:calc(clamp(56px,8.500vw,150px) + 24px);padding-bottom:5.5rem}
+.es .picado{height:clamp(56px,8.500vw,150px);border-top-width:6px;overflow:hidden}.es .picado svg{flex:1 0 clamp(68px,10vw,400px)}
+.es h1{font-size:min(5rem,14.300vw);line-height:.98;text-wrap:balance}
+.es .sub{font-size:1.5rem;font-weight:800;margin:1.1rem 0 1.8rem;line-height:1.25}
+.cta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;max-width:34rem}
+.cta div{background:var(--tinta);border-radius:.8rem;padding:.8rem .2rem .7rem;text-align:center}
+.cta b{display:block;font:400 min(3.1rem,10.800vw)/1 "Bowlby One",Impact,sans-serif;color:var(--amar);font-variant-numeric:tabular-nums}
+.cta span{font-weight:800;font-size:max(13px,.85rem)}
+.es .rac{width:100%;max-height:68vh;transform-origin:52% 4%;animation:mece 5s ease-in-out infinite alternate}@keyframes mece{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.baja{position:absolute;left:0;right:0;bottom:1.2rem;margin:auto;width:max-content;color:#fff;font-weight:800;text-decoration:none;padding:.6rem 1rem;display:flex;flex-direction:column;align-items:center}
+.baja svg{width:1.7rem;height:1.7rem;animation:cae 1.6s ease-in-out infinite}@keyframes cae{50%{transform:translateY(.4rem)}}
+.es .jgs{background:#fff;color:var(--tinta)}
+.jgr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem}
+.jgr button{border:3px solid transparent;background:none;border-radius:1rem;padding:.7rem .3rem;font-weight:800;line-height:1.15;font-size:max(14px,1.05rem);transition:background .3s,border-color .3s,transform .3s}
+.jgr svg{width:100%;height:7rem;display:block;margin-bottom:.5rem;overflow:visible}
+.jgr button[aria-pressed=true]{background:var(--amar);border-color:var(--tinta);transform:translateY(-.25rem)}.jgr button[aria-pressed=true] svg{animation:brinca .7s ease-out}
+@keyframes brinca{30%{transform:translateY(-.8rem) rotate(-4deg)}65%{transform:translateY(0) rotate(3deg)}}
+.pista{background:var(--tinta);color:#fff;border-radius:1rem;padding:1.2rem 1.5rem;margin-top:1.1rem;min-height:7.6rem;font-size:1.2rem;font-weight:600;line-height:1.35}.pista b{display:block;font:400 1.5rem/1.2 "Bowlby One",Impact,sans-serif;color:var(--amar);margin-bottom:.3rem}
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;font-size:1.25rem;font-weight:600;line-height:1.35}
+.pasos b{display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;background:var(--amar);color:var(--tinta);font:400 2rem/1 "Bowlby One",Impact,sans-serif;margin-bottom:.8rem}
+.compi{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.2rem}.compi span{background:var(--c);border:3px solid #fff;border-radius:99px;padding:.35rem 1.1rem;font-weight:800;font-size:1.1rem;text-shadow:0 0 5px #2b0719}
+.es .prem{background:var(--amar);color:var(--tinta)}.prem>div{display:grid;grid-template-columns:1fr 1fr;gap:2rem}.prem div div{display:flex;gap:1.2rem;align-items:center;font-size:1.15rem;font-weight:600;line-height:1.3}.prem svg{flex:none;width:9rem;height:8.400rem}.prem b{display:block;font-size:1.6rem;font-weight:800;line-height:1.1;margin-bottom:.3rem}
+.es .fin{background:var(--tinta);font-size:1.4rem;font-weight:800;line-height:1.35}.es .fin p{margin:0;max-width:44rem}
+@media(max-width:760px){.es .hero{grid-template-columns:1fr;gap:1.2rem;align-content:center}.es .rac{max-height:25vh}.jgr{grid-template-columns:repeat(2,minmax(0,1fr))}.jgr svg{height:6rem}.pasos,.prem>div{grid-template-columns:1fr;gap:1.5rem}.pasos p{display:grid;grid-template-columns:4rem 1fr;gap:1rem;align-items:center}.pasos b{margin:0}.es .jgs{display:flex;flex-direction:column}.jgr{order:2}.pista{order:1;position:sticky;top:8px;z-index:2;margin:0 0 1rem;min-height:8.600rem;font-size:1.05rem;padding:.9rem 1.1rem}.prem svg{width:7rem}}
+.pasos p{margin:0}
+
 /* ---------- PANEL ---------- */
 .panel{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:100%}
 .izq{background:var(--tinta);color:#fff;padding:20px;position:sticky;top:0;height:100vh;overflow:auto}
@@ -162,8 +202,8 @@ const pinta=(el,h)=>{if(el&&pintado.get(el)!==h){pintado.set(el,h);el.innerHTML=
 /* ================= DATOS INICIALES ================= */
 const COLORES=['#e8890c','#00857b','#5b2bd0','#1d4fd8','#b3261e','#3f7d1f','#8a4b16','#334155'];
 const inicio=()=>({
- pub:{escena:'bienvenida',
-  cfg:{titulo:'¡Feliz 2027!',nombre:'Primolimpiadas',fecha:new Date(2027,0,1).getTime(),url:'',vista:'equipos',lugares:[100,70,50,30,20,10]},
+ pub:{escena:'bienvenida',abierto:false,
+  cfg:{titulo:'¡Feliz 2027!',aviso:'¿Listos, familia Montero?',nombre:'Primolimpiadas',fecha:new Date(2027,0,1).getTime(),url:'',vista:'equipos',lugares:[100,70,50,30,20,10]},
   equipos:{
    f1:{"n": "Valadez Montero", "c": "#e8890c", "o": 1},
    f2:{"n": "Castillo Montero", "c": "#00857b", "o": 2},
@@ -326,14 +366,44 @@ const ordQuiz=()=>lugar(Object.entries(S.pub?.quiz?.pts||{}).filter(([id])=>S.ge
 const liga=()=>cfg().url||(/^https?:/.test(location.href)?location.href.split('#')[0]:'');
 const restaT=t=>!t?null:t.fin?t.fin-Red.now():t.resta;
 
+/* ================= PIEZAS COMPARTIDAS ================= */
+const COLPIC=['#ffc91f','#00a99d','#ffffff','#ff6b1a','#7a2bd0'];
+const banderin=c=>`<svg viewBox="0 0 100 80" preserveAspectRatio="none" aria-hidden="true"><path fill="${c}" fill-rule="evenodd" d="M2 0H98V62l-8 12-8-12-8 12-8-12-8 12-8-12-8 12-8-12-8 12-8-12-8 12-8-12-6 10zM50 12l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2zM16 14l7 9-7 9-7-9zM84 14l7 9-7 9-7-9zM22 44h10v7H22zM45 48h10v7H45zM68 44h10v7H68z"/></svg>`;
+const picado=()=>`<div class="picado">${Array.from({length:10},(_,i)=>banderin(COLPIC[i%5])).join('')}</div>`;
+let ac=null;const previa=window.name==='fiesta-prev'||window.name==='prev';
+
+/* ================= PÁGINA DE ESPERA (antes de abrir la fiesta) ================= */
+const JUEGOS_INV=[["Torre de vasos","<path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#ff6b1a\" d=\"M65 8h30l6 36h-42z\"/><path d=\"M62 28h36\" stroke=\"#fff\" stroke-width=\"5\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#ff6b1a\" d=\"M43 46h30l6 36h-42z\"/><path d=\"M40 66h36\" stroke=\"#fff\" stroke-width=\"5\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#ff6b1a\" d=\"M87 46h30l6 36h-42z\"/><path d=\"M84 66h36\" stroke=\"#fff\" stroke-width=\"5\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#ff6b1a\" d=\"M21 84h30l6 36h-42z\"/><path d=\"M18 104h36\" stroke=\"#fff\" stroke-width=\"5\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#ff6b1a\" d=\"M65 84h30l6 36h-42z\"/><path d=\"M62 104h36\" stroke=\"#fff\" stroke-width=\"5\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#ff6b1a\" d=\"M109 84h30l6 36h-42z\"/><path d=\"M106 104h36\" stroke=\"#fff\" stroke-width=\"5\"/>","Un minuto para armar la torre más alta. Tiene que aguantar 3 segundos de pie."],["Adivina la canción","<path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#7a2bd0\" d=\"M58 24l66-14v76a19 15 0 1 1-12-14V38L70 47v55a19 15 0 1 1-12-14z\"/><path d=\"M20 30q-10 14 0 28M144 40q10 14 0 28\" fill=\"none\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>","Suenan 5 segundos. El primero que levanta la mano contesta por su familia."],["Caras y gestos","<path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#00a99d\" d=\"M52 122q0-52 28-52t28 52z\"/><path d=\"M58 84L26 54M102 84l32-34\" fill=\"none\" stroke=\"#2b0719\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M58 84L26 54M102 84l32-34\" fill=\"none\" stroke=\"#00a99d\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"42\" r=\"26\" fill=\"#f2b98a\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"71\" cy=\"38\" r=\"3.500\" fill=\"#2b0719\"/><circle cx=\"89\" cy=\"38\" r=\"3.500\" fill=\"#2b0719\"/><ellipse cx=\"80\" cy=\"52\" rx=\"6\" ry=\"8\" fill=\"#2b0719\"/><path d=\"M12 30l-6-8M22 24l-2-11M146 26l7-8M136 20l2-10\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>","Uno actúa sin hablar y su familia adivina todo lo que pueda en 90 segundos."],["Trivia con celular","<rect x=\"42\" y=\"4\" width=\"76\" height=\"120\" rx=\"12\" fill=\"#2b0719\"/><rect x=\"49\" y=\"14\" width=\"62\" height=\"98\" rx=\"5\" fill=\"#fff\"/><rect x=\"54\" y=\"19\" width=\"25\" height=\"42\" rx=\"4\" fill=\"#7a2bd0\"/><rect x=\"82\" y=\"19\" width=\"25\" height=\"42\" rx=\"4\" fill=\"#c94a00\"/><rect x=\"54\" y=\"65\" width=\"25\" height=\"42\" rx=\"4\" fill=\"#00746c\"/><rect x=\"82\" y=\"65\" width=\"25\" height=\"42\" rx=\"4\" fill=\"#1d4fd8\"/><path d=\"M88 88l5 6 10-13\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>","La pregunta sale en la pantalla y contestas en tu celular. Entre más rápido, más puntos."],["Carrera de globos","<path d=\"M58 88q-10 16 2 34M106 84q12 18-2 38\" fill=\"none\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"56\" cy=\"50\" rx=\"32\" ry=\"38\" fill=\"#ff6b1a\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#ff6b1a\" d=\"M50 88h12l-6-8z\"/><ellipse cx=\"106\" cy=\"46\" rx=\"32\" ry=\"38\" fill=\"#1d4fd8\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#1d4fd8\" d=\"M100 84h12l-6-8z\"/><ellipse cx=\"45\" cy=\"34\" rx=\"6\" ry=\"10\" fill=\"#fff\" opacity=\".7\"/><ellipse cx=\"95\" cy=\"30\" rx=\"6\" ry=\"10\" fill=\"#fff\" opacity=\".7\"/>","En pareja, de espaldas y con un globo en medio. Ida y vuelta sin tirarlo."],["Sillas musicales","<path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#00a99d\" d=\"M42 10h14v66H42zM42 66h66v16H42zM42 82h12v42H42zM96 82h12v42H96z\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#ffc91f\" d=\"M56 18h8v40h-8z\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#7a2bd0\" d=\"M124 14l22-5v32a8 7 0 1 1-6-7V20l-10 2v25a8 7 0 1 1-6-7z\"/>","Cuando para la música, a sentarse. Gana la familia del último que quede."],["La momia de papel","<path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#f4ead9\" d=\"M50 124V74q0-14 14-14h32q14 0 14 14v50z\"/><rect x=\"54\" y=\"6\" width=\"52\" height=\"58\" rx=\"25\" fill=\"#f4ead9\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"58\" y=\"26\" width=\"44\" height=\"14\" fill=\"#2b0719\"/><circle cx=\"71\" cy=\"33\" r=\"5\" fill=\"#fff\"/><circle cx=\"90\" cy=\"33\" r=\"5\" fill=\"#fff\"/><path d=\"M58 50l42-6M62 16l34 4M52 80l56-10M52 98l56-10M52 114l56-8\" fill=\"none\" stroke=\"#2b0719\" stroke-width=\"3\"/><path d=\"M110 90q30 0 26 30\" fill=\"none\" stroke=\"#2b0719\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M110 90q30 0 26 30\" fill=\"none\" stroke=\"#f4ead9\" stroke-width=\"6\" stroke-linecap=\"round\"/>","Envuelve a tu familiar con papel de baño. Gana la momia más completa."],["Limón en la cuchara","<path d=\"M6 104L92 76\" stroke=\"#2b0719\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M6 104L92 76\" stroke=\"#cfd6dc\" stroke-width=\"9\" stroke-linecap=\"round\"/><ellipse cx=\"116\" cy=\"70\" rx=\"36\" ry=\"20\" fill=\"#cfd6dc\" transform=\"rotate(-16 116 70)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#8bbf2f\" d=\"M84 46q6-28 34-28 22 0 28 16l8 6-6 8q-6 20-32 20-26 0-32-22z\"/><ellipse cx=\"106\" cy=\"33\" rx=\"10\" ry=\"6\" fill=\"#fff\" opacity=\".6\"/>","Relevos con la cuchara en la boca y el limón encima. Si se cae, vuelves a empezar."]];
+const RACIMO="<svg class=\"rac\" viewBox=\"20 0 350 480\" aria-hidden=\"true\"><defs><radialGradient id=\"u\" cx=\".35\" cy=\".3\" r=\".8\"><stop offset=\"0\" stop-color=\"#d9ee7a\"/><stop offset=\"1\" stop-color=\"#7fa823\"/></radialGradient></defs><g transform=\"translate(0,100)\"><path d=\"M195 80V-50q0-22 26-30\" fill=\"none\" stroke=\"#6b3d1e\" stroke-width=\"16\" stroke-linecap=\"round\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#3f9b3a\" d=\"M198 10q30-80 130-60-20 90-130 60z\"/><circle cx=\"125\" cy=\"110\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"112\" cy=\"96\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"195\" cy=\"102\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"182\" cy=\"88\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"265\" cy=\"110\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"252\" cy=\"96\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"90\" cy=\"170\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"77\" cy=\"156\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"160\" cy=\"168\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"147\" cy=\"154\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"230\" cy=\"168\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"217\" cy=\"154\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"300\" cy=\"170\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"287\" cy=\"156\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"125\" cy=\"230\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"112\" cy=\"216\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"195\" cy=\"232\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"182\" cy=\"218\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"265\" cy=\"230\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"252\" cy=\"216\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"160\" cy=\"292\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"147\" cy=\"278\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"230\" cy=\"292\" r=\"40\" fill=\"url(#u)\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"217\" cy=\"278\" rx=\"9\" ry=\"6\" fill=\"#fff\" opacity=\".7\"/></g></svg>",COPA="<svg viewBox=\"0 0 160 150\"><path d=\"M42 26H14q0 44 40 46M118 26h28q0 44-40 46\" fill=\"none\" stroke=\"#2b0719\" stroke-width=\"17\"/><path d=\"M42 26H14q0 44 40 46M118 26h28q0 44-40 46\" fill=\"none\" stroke=\"#ff6b1a\" stroke-width=\"8\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#ff6b1a\" d=\"M38 10h84q0 78-34 86v20h24v24H48v-24h24V96Q38 88 38 10z\"/><path fill=\"#fff\" d=\"M80 26l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z\"/></svg>",MEDALLA="<svg viewBox=\"0 0 160 150\"><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#7a2bd0\" d=\"M36 4h32l24 56H64z\"/><path stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#00a99d\" d=\"M124 4H92L68 60h28z\"/><circle cx=\"80\" cy=\"96\" r=\"46\" fill=\"#fff\" stroke=\"#2b0719\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"96\" r=\"35\" fill=\"#d1006c\"/><text x=\"80\" y=\"104\" text-anchor=\"middle\" font-family=\"Bowlby One\" font-size=\"22\" fill=\"#fff\">MVP</text></svg>";
+function verEspera(){
+ const base=inicio().pub,R=document.documentElement,proy=vista==='pantalla';R.classList.add('vesp');
+ $('#app').innerHTML=`<div class="es"><section class="hero">${picado()}<div><h1 id="esT"></h1><p class="sub">Las Primolimpiadas de Año Nuevo ya casi empiezan. ¡Espérenlas!</p><div class="cta" role="timer" id="cta">${['días','horas','minutos','segundos'].map(x=>`<div><b>0</b><span>${x}</span></div>`).join('')}</div></div>${RACIMO}<a class="baja" href="#juegos" id="baja">Mira lo que viene<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8 8 8-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></section>
+ <section class="jgs"><h2>Vamos a jugar</h2><div class="jgr">${JUEGOS_INV.map(([n,x],i)=>`<button data-j="${i}" aria-pressed="false"><svg viewBox="0 0 160 130" aria-hidden="true">${x}</svg>${n}</button>`).join('')}</div><div class="pista" id="pista"></div></section>
+ <section><h2>Así funciona</h2><div class="pasos"><p><b>1</b><span>Escanea el código QR que saldrá en la pantalla, elige a tu familia y toca tu nombre.</span></p><p><b>2</b><span>Cada juego da puntos: 100 al primer lugar, 70 al segundo y 50 al tercero.</span></p><p><b>3</b><span>El marcador se mueve en vivo toda la noche, por familia y por jugador.</span></p></div><div class="compi" id="compi"></div></section>
+ <section class="prem"><h2>Habrá premios</h2><div><div>${COPA}<span><b>Familia campeona</b>La que junte más puntos</span></div><div>${MEDALLA}<span><b>MVP de la noche</b>Los jugadores con más puntos</span></div></div></section>
+ <section class="fin"><p>Trae tu celular con pila. ¿No tienes? También juegas: te anotamos ahí mismo.</p></section>${proy&&!previa?'<button class="sonido" id="sonE" style="position:fixed">Pantalla completa y sonido</button>':''}</div>`;
+ const E=$('.es'),secs=[...E.querySelectorAll('section')];let act=-1,toque=0;
+ const juego=i=>{act=i;E.querySelectorAll('[data-j]').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));$('#pista').innerHTML=`<b>${JUEGOS_INV[i][0]}</b>${JUEGOS_INV[i][2]}`};juego(0);
+ E.addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){toque=Date.now();juego(+b.dataset.j)}});
+ $('#baja').onclick=e=>{e.preventDefault();secs[1].scrollIntoView()};
+ const b=$('#sonE');if(b)b.onclick=()=>{ac=new AudioContext();document.documentElement.requestFullscreen?.().catch(()=>{});b.remove()};
+ const relojes=[setInterval(()=>{if(Date.now()-toque>12000)juego((act+1)%JUEGOS_INV.length)},3500)];
+ if(proy){let i=0,uso=0;for(const x of['wheel','touchstart','keydown','pointerdown'])addEventListener(x,()=>uso=Date.now(),{passive:true}); // en el proyector avanza sola
+  relojes.push(setInterval(()=>{if(Date.now()-uso<30000)return;i=(i+1)%4;secs[i].scrollIntoView()},14000))}
+ const tic=()=>{const f=(cfg().fecha||base.cfg.fecha)-Red.now(),s=Math.max(0,Math.ceil(f/1000)),v=[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60];
+  E.querySelectorAll('.cta b').forEach((el,k)=>{const t=k?String(v[k]).padStart(2,'0'):String(v[k]);if(el.textContent!==t)el.textContent=t})};
+ tic();relojes.push(setInterval(tic,250));
+ const pintaE=()=>{$('#esT').textContent=cfg().aviso||base.cfg.aviso;const q=equipos();pinta($('#compi'),(q.length?q:Object.values(base.equipos)).map(t=>`<span style="--c:${color(t.c)}">${esc(t.n)}</span>`).join(''))};
+ pintaE();pintaE.cierra=()=>{relojes.forEach(clearInterval);R.classList.remove('vesp');scrollTo(0,0)};
+ return pintaE;
+}
+
 /* ================= PROYECTOR ================= */
 function verPantalla(){
- const previa=window.name==='fiesta-prev'||window.name==='prev';
- const cols=['#ffc91f','#00a99d','#ffffff','#ff6b1a','#7a2bd0'];
- const banderin=c=>`<svg viewBox="0 0 100 80" preserveAspectRatio="none"><path fill="${c}" fill-rule="evenodd" d="M2 0H98V62l-8 12-8-12-8 12-8-12-8 12-8-12-8 12-8-12-8 12-8-12-8 12-8-12-6 10zM50 12l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2zM16 14l7 9-7 9-7-9zM84 14l7 9-7 9-7-9zM22 44h10v7H22zM45 48h10v7H45zM68 44h10v7H68z"/></svg>`;
- $('#app').innerHTML=`<div class="pant"><div class="picado">${Array.from({length:10},(_,i)=>banderin(cols[i%5])).join('')}</div><div id="esc"></div><canvas id="cv"></canvas>${previa?'':'<button class="sonido" id="son">Pantalla completa y sonido</button>'}</div>`;
+ const cols=COLPIC;
+ $('#app').innerHTML=`<div class="pant">${picado()}<div id="esc"></div><canvas id="cv"></canvas>${previa||ac?'':'<button class="sonido" id="son">Pantalla completa y sonido</button>'}</div>`;
  /* sonido */
- let ac=null;const nota=(f,t=0,d=.15,v=.2,tipo='triangle')=>{if(!ac)return;const o=ac.createOscillator(),g=ac.createGain(),a=ac.currentTime+t;o.type=tipo;o.frequency.value=f;g.gain.setValueAtTime(v,a);g.gain.exponentialRampToValueAtTime(.001,a+d);o.connect(g).connect(ac.destination);o.start(a);o.stop(a+d)};
+ const nota=(f,t=0,d=.15,v=.2,tipo='triangle')=>{if(!ac)return;const o=ac.createOscillator(),g=ac.createGain(),a=ac.currentTime+t;o.type=tipo;o.frequency.value=f;g.gain.setValueAtTime(v,a);g.gain.exponentialRampToValueAtTime(.001,a+d);o.connect(g).connect(ac.destination);o.start(a);o.stop(a+d)};
  const fanfarria=()=>[523,659,784,1047,784,1047].forEach((f,i)=>nota(f,i*.13,.35));
  const son=$('#son');if(son)son.onclick=()=>{ac=new AudioContext();fanfarria();document.documentElement.requestFullscreen?.().catch(()=>{});son.remove()};
  /* confeti */
@@ -450,7 +520,7 @@ function verPanel(){
  const ro=new ResizeObserver(()=>ifr.style.transform=`scale(${$('#prev').clientWidth/1280})`);ro.observe($('#prev'));
  const p0=()=>S.pub||{};
  const mov=(o)=>({['pub/movs/'+nid()]:{ts:Red.now(),...o}});
- const escena=(e,x={})=>up({'pub/escena':e,...x});
+ const escena=(e,x={})=>up({'pub/escena':e,'pub/abierto':true,...x});
  const pregs=()=>S.priv?.preguntas||[],jgs=()=>S.priv?.juegos||[];
  const mezcla=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);
 
@@ -477,6 +547,7 @@ function verPanel(){
  const A={
   tab:v=>{tab=v;for(const el of [$('#tA'),$('#tB')])pintado.delete(el)},
   esc:v=>v==='abrazos'?(tab='abrazos',S.pub.abrazo?escena(v):A.zini()):escena(v,v==='podio'||v==='mvp'?{'pub/podio':0}:{}),
+  abre:()=>escena('bienvenida'),cierra:()=>up({'pub/abierto':false}),
   vista:v=>escena('ranking',{'pub/cfg/vista':v}),
   abrir:()=>{const w=window.open(url('pantalla'),CONFIG?'_blank':'fiesta-pantalla','width=1280,height=720');if(!w)falla('el navegador bloqueó la ventana. Permite las ventanas emergentes.')},
   cel:()=>window.open(url('celular'),CONFIG?'_blank':'fiesta-cel'+nid(),'width=390,height=780'),
@@ -550,8 +621,8 @@ function verPanel(){
   if(abajo)return;const p=S.pub,c=cfg(),q=p.quiz||{},J=jugs(),e=p.escena;
   pinta($('#est'),`<span>${Red.modo==='ensayo'?'Modo ensayo (solo esta compu)':'En línea'}</span><span>${J.filter(j=>j.cel).length} con celular de ${J.length} personas</span><span>${equipos().length} familias</span>`);
   const oo=e==='mvp'?ordJu():ordEq(),tie=oo.filter(x=>x.l===1).length>1&&oo[0].p>0;
-  pone($('#vivo'),`<div class="gr">${bt('abrir','Abrir pantalla del proyector','am')}${bt('cel','Abrir celular de prueba')}</div>
-   <div class="escs">${[['bienvenida','Bienvenida'],['cuenta','Cuenta regresiva'],['juego','Juego'],['ranking','Ranking'],['quiz','Trivia'],['podio','Podio de familias'],['mvp','Podio MVP'],['abrazos','Abrazos']].map(([k,t])=>pr('esc:'+k,t,e===k)).join('')}</div>
+  pone($('#vivo'),`${p.abierto?`<div class="gr">${bt('cierra','Volver a la página de espera','chico')}</div>`:`<div class="nota" style="color:var(--tinta);margin-top:14px">Ahorita todos ven el conteo y la dinámica. Al abrir la fiesta, sus pantallas cambian solas al juego.<div class="gr" style="margin-bottom:4px">${bt('abre','Abrir la fiesta','pri')}</div></div>`}<div class="gr">${bt('abrir','Abrir pantalla del proyector','am')}${bt('cel','Abrir celular de prueba')}</div>
+   <div class="escs">${[['bienvenida','Bienvenida'],['cuenta','Cuenta regresiva'],['juego','Juego'],['ranking','Ranking'],['quiz','Trivia'],['podio','Podio de familias'],['mvp','Podio MVP'],['abrazos','Abrazos']].map(([k,t])=>pr('esc:'+k,t,p.abierto&&e===k)).join('')}</div>
    ${e==='ranking'?`<div class="gr">${pr('vista:equipos','Por familias',c.vista!=='jugadores')}${pr('vista:jugadores','Individual',c.vista==='jugadores')}</div>`:''}
    ${e==='podio'||e==='mvp'?`<div class="gr">${bt('podio',['Revelar 3er lugar','Revelar 2do lugar',e==='mvp'?'Revelar al MVP':'Revelar a la campeona','Ya se reveló todo'][p.podio||0],'am',(p.podio||0)>2?'disabled':'')}${tie?'<span>Ojo: hay empate en primer lugar.</span>':''}</div>`:''}
    ${e==='juego'?`<div class="gr">${bt('tini','Iniciar tiempo','am',p.timer?'':'disabled')}${bt('tpau','Pausar','',p.timer?.fin?'':'disabled')}${[30,60,90,180].map(s=>bt('tset:'+s,mmss(s*1000))).join('')}</div>`:''}
@@ -584,7 +655,7 @@ function verPanel(){
    const EST=[['','Juega'],['au','No vino'],['mem','En memoria']];
    b=`<h2>Personas (${J.length})</h2><p>Cada quien toca su nombre en su celular. Marca «No vino» a quien falte para que no salga en sorteos ni abrazos.</p><div class="ren"><input id="nuevoJ" placeholder="Nombre" maxlength="20" aria-label="Nombre"><select id="nuevoE" aria-label="Familia">${equipos().map(t=>`<option value="${esc(t.id)}">${esc(t.n)}</option>`).join('')}</select>${bt('jumas','Agregar','pri')}</div>`+equipos().map(t=>`<h2>${esc(t.n)}</h2>`+abc(lista(S.gente).filter(j=>j.e===t.id)).map(j=>`<div class="ren per"><input data-c="ju,${esc(j.id)},n" value="${esc(j.n)}" maxlength="20" aria-label="Nombre">${j.cel?'<small>con celular</small>':''}<select data-c="ju,${esc(j.id)},e" aria-label="Familia de ${esc(j.n)}">${equipos().map(x=>`<option value="${esc(x.id)}" ${x.id===j.e?'selected':''}>${esc(x.n)}</option>`).join('')}</select>${p.gente?.[j.id]?`<select data-c="ju,${esc(j.id)},est" aria-label="Estado de ${esc(j.n)}">${EST.map(([v,n])=>`<option value="${v}" ${(j.est||'')===v?'selected':''}>${n}</option>`).join('')}</select>`:''}${bt('judel:'+j.id,'Quitar','chico')}</div>`).join('')).join('')}
   if(tab==='ajustes'){const d=new Date(c.fecha),z=n=>String(n).padStart(2,'0');
-   a=`<h2>Textos y fecha</h2><label>Título de bienvenida<input data-c="cfg,titulo" value="${esc(c.titulo)}"></label><label>Nombre del torneo<input data-c="cfg,nombre" value="${esc(c.nombre)}"></label><label>Hora de la cuenta regresiva<input type="datetime-local" data-c="cfg,fecha" value="${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}T${z(d.getHours())}:${z(d.getMinutes())}"></label><label>Puntos por lugar<input data-c="lug" value="${esc((c.lugares||[]).join(', '))}"></label><label>Dirección para el QR (vacío = esta misma página)<input data-c="cfg,url" value="${esc(c.url)}" placeholder="https://"></label>`;
+   a=`<h2>Textos y fecha</h2><label>Título de bienvenida<input data-c="cfg,titulo" value="${esc(c.titulo)}"></label><label>Mensaje de la página de espera<input data-c="cfg,aviso" value="${esc(c.aviso||inicio().pub.cfg.aviso)}"></label><label>Nombre del torneo<input data-c="cfg,nombre" value="${esc(c.nombre)}"></label><label>Hora de la cuenta regresiva<input type="datetime-local" data-c="cfg,fecha" value="${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}T${z(d.getHours())}:${z(d.getMinutes())}"></label><label>Puntos por lugar<input data-c="lug" value="${esc((c.lugares||[]).join(', '))}"></label><label>Dirección para el QR (vacío = esta misma página)<input data-c="cfg,url" value="${esc(c.url)}" placeholder="https://"></label>`;
    b=`<h2>Traer cambios de Claude</h2><p>Copia lo que tienes, pídele a Claude los cambios y pega aquí su respuesta.</p><textarea id="json" style="min-height:130px" aria-label="Datos"></textarea><div class="gr">${bt('exporta','Copiar lo que tengo')}${bt('importa','Cargar lo pegado','pri')}</div><label>O elige un archivo que te dio Claude<input type="file" id="arch" accept=".json,.txt"></label><p role="status">${esc(jsonMsg)}</p><h2>Empezar de cero</h2><p>Las preguntas, los juegos y la lista de la familia se conservan.</p><div class="gr">${bt('borra:puntos','Borrar puntos')}${bt('borra:todo','Borrar puntos y registros')}</div>`}
   pone($('#tA'),a);pone($('#tB'),b);
  }
@@ -593,16 +664,18 @@ function verPanel(){
 }
 
 /* ================= ARRANQUE ================= */
+addEventListener('hashchange',()=>location.reload());
 (async()=>{
+ let jugando=false,juego=null;const espera=vista==='panel'?null:verEspera(); // se ve desde el primer instante, aun sin conexión
  try{await Red.listo();
   if(vista==='panel'&&!Red.host)await new Promise(ok=>{$('#app').innerHTML='<form class="puerta"><h1>Panel de control</h1><p>Escribe tu clave de organizador. La primera vez que entras, la que pongas queda como la clave.</p><input id="clave" minlength="4" maxlength="40" required autocomplete="off" aria-label="Clave"><button class="bt pri">Entrar</button><p id="mal" role="alert"></p></form>';
    $('form').onsubmit=async e=>{e.preventDefault();try{await Red.entrar($('#clave').value);ok()}catch{$('#mal').textContent='Esa clave no es.'}}});
-  const pinta1=vista==='panel'?verPanel():vista==='pantalla'?verPantalla():verCelular();
+  const pinta1=vista==='panel'?verPanel():()=>{const ab=!!S.pub?.abierto;if(ab&&!jugando){jugando=true;espera.cierra();juego=vista==='pantalla'?verPantalla():verCelular()}else if(!ab&&jugando&&S.pub)return location.reload();(jugando?juego:espera)()};
   let sembrado=false;
   Red.on('jugadores',v=>{S.jug=v||{};juntar();pinta1()});
   if(vista==='panel'){Red.on('priv',v=>{S.priv=v;pinta1()});Red.on('resp',v=>{S.resp=v||{};pinta1()})}
   Red.on('pub',v=>{if(!v&&vista==='panel'&&!sembrado){sembrado=true;const d=inicio();up({pub:d.pub,priv:d.priv});return}S.pub=v;juntar();pinta1()});
- }catch(e){console.error(e);$('#app').innerHTML='<p style="padding:24px"></p>';$('#app p').textContent='No se pudo conectar: '+(e.message||e)}
+ }catch(e){console.error(e);if(espera)return setTimeout(()=>location.reload(),30000);$('#app').innerHTML='<p style="padding:24px"></p>';$('#app p').textContent='No se pudo conectar: '+(e.message||e)}
 })();
 }
 </script>
