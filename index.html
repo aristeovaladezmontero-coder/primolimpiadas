@@ -111,6 +111,9 @@ button{cursor:pointer}
 .pant.noche{background:linear-gradient(#050b24,#101d4a 65%,#23306b);color:#fff;--luz:#ffd766;--txt:#fff;--som:#00000080}.pant.noche .nieve{display:none}#fw{z-index:0}.pant #esc{z-index:1}
 .anio{font:400 calc(var(--u)*19)/.9 "Bowlby One",Impact,sans-serif;color:#ffd766;text-shadow:0 0 calc(var(--u)*3) #ffb52e99,calc(var(--u)*.6) calc(var(--u)*.6) 0 #7a4a00}
 .pausa{display:flex;align-items:center;gap:calc(var(--u)*4);width:100%}.pausa>div{flex:1}.pausa .gigante{font-size:calc(var(--u)*13)}.pausa .famv{height:calc(var(--u)*27)}
+.cierre{display:grid;gap:calc(var(--u)*1.500);max-width:calc(var(--u)*78)}.cierre p{margin:0;font-weight:800;font-size:calc(var(--u)*3.100);line-height:1.25;text-wrap:balance;opacity:0;animation:sube 1.800s ease-out both}.cierre p:first-child{font:400 calc(var(--u)*4.600)/1.080 "Bowlby One",Impact,sans-serif;color:var(--amar)}@keyframes sube{from{opacity:0;transform:translateY(calc(var(--u)*1.500))}to{opacity:1;transform:none}}
+.picado{transition:opacity 2s}.pant.deseo .picado{opacity:.12}.cielo{position:absolute;inset:calc(var(--u)*-10) calc(var(--u)*-6) calc(var(--u)*-4);z-index:-1}.cielo i{position:absolute;border-radius:50%;background:#fff;animation:foco 3s ease-in-out infinite}
+.dtx{transition:opacity 3s}.abz .dtx.baja_{opacity:.14}.pant.noche h1,.pant.noche .frase,.pant.noche .ins{text-shadow:0 0 calc(var(--u)*.5) #050b24,0 0 calc(var(--u)*1.200) #050b24,0 0 calc(var(--u)*2.400) #050b24}.estr{width:calc(var(--u)*22);height:calc(var(--u)*22);filter:drop-shadow(0 0 calc(var(--u)*(1 + var(--p,0)*3)) #ffd766);transform:scale(calc(.62 + var(--p,0)*.5));transition:transform .3s linear}
 /* ---------- CELULAR ---------- */
 .cel{min-height:100vh;min-height:100dvh;background:var(--rosa);color:var(--txt);padding:20px 18px 28px;display:flex;flex-direction:column;gap:16px;max-width:560px;margin:auto}
 body.vcel{background:var(--rosa)}
@@ -214,6 +217,19 @@ html.vesp{font-size:clamp(16px,1.45vw,30px);scroll-behavior:smooth}html.vesp,htm
 .opsed label{display:flex;gap:8px;align-items:center}
 .puerta{max-width:440px;margin:12vh auto;padding:20px}
 .puerta input{width:100%;min-height:50px;border:2px solid var(--tinta);border-radius:10px;padding:0 14px;margin:12px 0;font-size:18px}
+
+/* ---------- MURO DE FOTOS ---------- */
+.pola{background:#fffdf6;color:#14261b;padding:calc(var(--u)*.7) calc(var(--u)*.7) 0;box-shadow:0 calc(var(--u)*.5) calc(var(--u)*1.600) #0008;text-align:center;transform:rotate(var(--r,0deg))}.pola img{display:block;background:#e8dfd2}
+.pola b{display:block;font-weight:800;line-height:1.15;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.muro{flex:1;min-height:0;width:100%;display:grid;grid-template-columns:repeat(5,auto);justify-content:center;align-content:center;gap:calc(var(--u)*1.400) calc(var(--u)*2.200)}.muro .pola{animation:cae .7s cubic-bezier(.2,1.2,.4,1) both}.muro .pola img{width:calc(var(--u)*13.200);height:calc(var(--u)*13.200);object-fit:cover;object-position:50% 30%}.muro .pola b{width:calc(var(--u)*13.200);font-size:calc(var(--u)*1.600);padding:calc(var(--u)*.5) 0 calc(var(--u)*.6)}
+@keyframes cae{from{opacity:0;transform:translateY(calc(var(--u)*-6)) rotate(calc(var(--r,0deg)*3)) scale(1.150)}}
+.mcab{display:flex;justify-content:space-between;align-items:center;width:100%;gap:calc(var(--u)*2);padding:0 calc(var(--u)*5)}.mcab h1{font-size:calc(var(--u)*3.600);color:var(--luz)}.mcab span{font-weight:800;font-size:calc(var(--u)*2)}.mcab .reloj{font-size:calc(var(--u)*3.600)}
+.grande.pola{animation:cae .8s cubic-bezier(.2,1.2,.4,1) both;padding:calc(var(--u)*1) calc(var(--u)*1) 0;max-width:calc(var(--u)*84)}.grande.pola img{max-width:calc(var(--u)*72);height:calc(var(--u)*33);min-width:calc(var(--u)*22);object-fit:contain;margin:auto}.grande.pola b{font-size:calc(var(--u)*2.600);padding:calc(var(--u)*.8) 0 calc(var(--u)*.2);max-width:calc(var(--u)*72);margin:auto}.grande.pola p{margin:0;font-weight:600;font-size:calc(var(--u)*2);padding-bottom:calc(var(--u)*.9);min-height:calc(var(--u)*.9)}
+#pop{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding-top:calc(var(--u)*5);background:#0a1f15b8;animation:aso .4s both}#pop:empty{display:none}@keyframes aso{from{opacity:0}}
+.cel .cam,.fcel .ir{display:flex;align-items:center;justify-content:center;gap:10px}.cam svg{width:28px;height:28px;flex:none}
+.fcel{position:fixed;inset:0;z-index:50;background:var(--rosa);color:var(--txt);overflow:auto;padding:22px 18px 28px}.fcel>div{max-width:524px;margin:auto;display:flex;flex-direction:column;gap:14px}.fcel h1{font-size:30px}.fcel img{align-self:center;max-width:100%;max-height:46vh;border:8px solid #fffdf6;border-bottom-width:26px;box-shadow:0 6px 18px #0006}.fcel p{margin:0;font-size:18px}.fcel input{width:100%;min-height:54px;border:3px solid var(--tinta);border-radius:12px;padding:0 14px;font-size:18px;background:#fff;color:var(--tinta)}.fcel .ir{min-height:58px;border:3px solid var(--tinta);border-radius:12px;background:var(--amar);color:var(--tinta);font-weight:800;font-size:20px;width:100%}.fcel .seg{min-height:50px;border:2px solid #ffffff99;border-radius:12px;background:transparent;color:inherit;font-weight:800;font-size:17px}.fcel button:disabled{opacity:.55}
+.fgr{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:12px}.fgr>div{border:1.5px solid var(--linea);border-radius:10px;padding:8px;font-size:14px;display:flex;flex-direction:column;gap:6px;overflow-wrap:anywhere}.fgr img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;display:block}.fgr .oc img{opacity:.35}.fgr small{display:block}.enp{display:flex;align-items:center;gap:10px;background:#fff3c4;color:var(--tinta);border-radius:12px;padding:8px 10px;margin:12px 0}.enp img{width:52px;height:52px;object-fit:cover;border-radius:6px}.enp span{flex:1}
+.tabs{flex-wrap:wrap;overflow:visible}
 </style>
 </head>
 <body>
@@ -238,7 +254,7 @@ const pinta=(el,h)=>{if(el&&pintado.get(el)!==h){pintado.set(el,h);el.innerHTML=
 const COLORES=['#e8890c','#00857b','#5b2bd0','#1d4fd8','#b3261e','#3f7d1f','#8a4b16','#334155'];
 const inicio=()=>({
  pub:{escena:'bienvenida',abierto:false,
-  cfg:{titulo:'¡Feliz 2027!',aviso:'¿Listos, familia Montero?',frases:"¿Everth mantendrá el primer lugar? Lo veremos…\nLes recordamos: nada es para llevar, todo se disfruta aquí. | Atte. la vida\nSe aceptan apuestas, pero solo de tamales.\n¿Aris volverá a comer pasto?\nVenimos a hacer el ridículo. Si no, ¿qué chiste tiene?\nTraigan zapato cómodo y poca vergüenza.\n#FREE LALO\nEl que no baila, cuida las bolsas. | Atte. las tías\nEl que se ofenda, pierde doble. | Atte. el árbitro\n¿Sebastián ganará?\nAquí se pierde con dignidad… o se gana sin ella.\nAquí todos somos familia… hasta que empieza el marcador.\n¿Axel todavía es un nene?\nProhibido decir «yo nomás vengo a ver». | Atte. la organización\nLos abrazos son gratis. Abusen.\nFamilia que juega unida, se acusa de tramposa unida.\nUn año más viejos, cero años más serios.\nQuien llegue tarde, juega doble. | Atte. el árbitro\nEl que diga «yo en mis tiempos», pasa primero.\nNadie se va sin foto, sin abrazo y sin recalentado. | Atte. la cocina\nSi se ríen de ti, ya ganaste la noche.\nLo importante es competir. Eso dicen los que pierden.\nLo bailado nadie nos lo quita. | Atte. la vida",nombre:'Primolimpiadas',fecha:new Date(2027,0,1).getTime(),url:'',vista:'equipos',lugares:[100,70,50,30,20,10]},
+  cfg:{titulo:'¡Feliz 2027!',aviso:'¿Listos, familia Montero?',cierre:"Gracias por el tiempo que pasamos juntos este año.\nPor las sobremesas largas, las risas que se oyen hasta la calle y los abrazos que no se piden.\nFamilia es saber que siempre hay un lugar en la mesa para ti.\nQue el 2027 nos encuentre así: juntos.",frases:"¿Everth mantendrá el primer lugar? Lo veremos…\nLes recordamos: nada es para llevar, todo se disfruta aquí. | Atte. la vida\nSe aceptan apuestas, pero solo de tamales.\n¿Aris volverá a comer pasto?\nVenimos a hacer el ridículo. Si no, ¿qué chiste tiene?\nTraigan zapato cómodo y poca vergüenza.\n#FREE LALO\nEl que no baila, cuida las bolsas. | Atte. las tías\nEl que se ofenda, pierde doble. | Atte. el árbitro\n¿Sebastián ganará?\nAquí se pierde con dignidad… o se gana sin ella.\nAquí todos somos familia… hasta que empieza el marcador.\n¿Axel todavía es un nene?\nProhibido decir «yo nomás vengo a ver». | Atte. la organización\nLos abrazos son gratis. Abusen.\nFamilia que juega unida, se acusa de tramposa unida.\nUn año más viejos, cero años más serios.\nQuien llegue tarde, juega doble. | Atte. el árbitro\nEl que diga «yo en mis tiempos», pasa primero.\nNadie se va sin foto, sin abrazo y sin recalentado. | Atte. la cocina\nSi se ríen de ti, ya ganaste la noche.\nLo importante es competir. Eso dicen los que pierden.\nLo bailado nadie nos lo quita. | Atte. la vida",nombre:'Primolimpiadas',fecha:new Date(2027,0,1).getTime(),url:'',vista:'equipos',lugares:[100,70,50,30,20,10]},
   equipos:{
    f1:{"n": "Valadez Montero", "c": "#e8890c", "o": 1},
    f2:{"n": "Castillo Montero", "c": "#00857b", "o": 2},
@@ -373,13 +389,14 @@ function redLocal(){
  const leer=p=>p.split('/').reduce((o,k)=>o==null?null:o[k],arbol)??null;
  const poner=(p,v)=>{const ks=p.split('/'),u=ks.pop();let o=arbol;for(const k of ks){if(o[k]==null||typeof o[k]!=='object')o[k]={};o=o[k]}if(v===null)delete o[u];else o[u]=v};
  const avisa=()=>subs.forEach(s=>{const v=leer(s.p),j=JSON.stringify(v);if(j!==s.j){s.j=j;s.f(v)}});
- const aplica=ob=>{for(const[p,v]of Object.entries(ob))poner(p,v);try{localStorage.setItem('fiesta2027',JSON.stringify(arbol))}catch{}
+ const aplica=ob=>{for(const[p,v]of Object.entries(ob))poner(p,v);try{localStorage.setItem('fiesta2027',JSON.stringify({...arbol,fotos:undefined,fotosimg:undefined}))}catch{}
   for(const w of hijos){try{w.closed?hijos.delete(w):w.postMessage({fiesta:'arbol',arbol},'*')}catch{hijos.delete(w)}}avisa()};
  return{modo:'ensayo',uid:'u'+nid(),host:true,now:()=>Date.now(),
   async listo(){
    if(raiz)await new Promise(r=>{addEventListener('message',e=>{if(e.source===raiz&&e.data?.fiesta==='arbol'){arbol=e.data.arbol;avisa();r()}});raiz.postMessage({fiesta:'hola'},'*')});
    else{try{arbol=JSON.parse(localStorage.getItem('fiesta2027'))||{}}catch{}
     addEventListener('message',e=>{if(e.data?.fiesta==='hola'){hijos.add(e.source);e.source.postMessage({fiesta:'arbol',arbol},'*')}if(e.data?.fiesta==='up'&&hijos.has(e.source))aplica(e.data.ob)})}},
+  leer:async p=>leer(p),llaves:async(p,q)=>Object.keys(leer(p)||{}).filter(k=>k.startsWith(q)),
   on(p,f){const v=leer(p);subs.push({p,f,j:JSON.stringify(v)});f(v)},
   async up(ob){ob=JSON.parse(JSON.stringify(ob),(k,v)=>v&&v['.sv']?Date.now():v);raiz?raiz.postMessage({fiesta:'up',ob},'*'):aplica(ob)}}
 }
@@ -393,6 +410,7 @@ function redFirebase(){
    db.ref('.info/connected').on('value',s=>{R.con=s.val();document.body.dataset.con=s.val()?1:0});
    if(vista==='panel')R.host=(await db.ref('fiesta/hosts/'+R.uid).get()).exists()},
   async entrar(pin){await db.ref('fiesta/clave').set(pin).catch(()=>{});await db.ref('fiesta/hosts/'+R.uid).set(pin);R.host=true},
+  leer:async p=>(await db.ref('fiesta/'+p).get()).val(),llaves:async(p,q)=>Object.keys((await db.ref('fiesta/'+p).orderByKey().startAt(q).endAt(q+'~').get()).val()||{}),
   on(p,f,no){db.ref('fiesta/'+p).on('value',s=>f(s.val()),e=>no?no(e):falla(e))},
   up:ob=>db.ref('fiesta').update(JSON.parse(JSON.stringify(ob)))};
  return R}
@@ -401,12 +419,15 @@ const falla=e=>{console.error(e);let d=$('#falla');if(!d){d=document.createEleme
 const up=ob=>Red.up(ob).catch(falla);
 
 /* ================= ESTADO Y CUENTAS ================= */
-const S={pub:null,priv:null,jug:{},resp:{},gente:{},ba:{},vi:{},tz:{},sec:null};
+const S={pub:null,priv:null,jug:{},resp:{},gente:{},ba:{},vi:{},tz:{},sec:null,fotos:{}};
+const JPG=/^data:image\/jpeg;base64,[\w+/=]+$/,DEM={bienvenida:1500,muro:1500,pausa:1500,ranking:8000,anuevo:25000}; // escenas donde sale una foto y cuánto espera
+const fotosV=()=>lista(S.fotos).filter(f=>!f.o&&f.u).sort((a,b)=>a.t-b.t),quienF=f=>String(S.gente[pidDe(f.u)]?.n||f.n||'Familia'),durR=n=>Math.max(1800,Math.min(4000,240000/Math.max(1,n)));
 /* Persona = alguien de la lista familiar (pub/gente) o quien se registró a mano. est: ''=juega, 'au'=no vino, 'mem'=en memoria */
 const pidDe=uid=>{const p=S.jug?.[uid]?.p;return p&&S.pub?.gente?.[p]?p:uid};
 const juntar=()=>{const g={};for(const[id,x]of Object.entries(S.pub?.gente||{}))g[id]={...x};for(const[u,x]of Object.entries(S.jug||{})){const id=pidDe(u);if(id!==u)g[id].cel=1;else g[u]={n:x.n,e:x.e,cel:1}}S.gente=g};
 const abc=a=>a.sort((x,y)=>String(x.n).localeCompare(String(y.n),'es'));
-const enMemoria=()=>lista(S.gente).filter(x=>x.est==='mem');
+const enMemoria=()=>[...homen().filter(x=>x.c).map(x=>({id:'hom',n:x.n})),...lista(S.gente).filter(x=>x.est==='mem')];
+const HOMEN=[{n:'Pin Montero',t:'Quien inició esta familia. Gracias a él, hoy estamos todos aquí.',c:1},{n:'Carlos Castillo',t:'Siempre en nuestro corazón. Este abrazo también es para ti.'}],homen=()=>S.pub?.homenajes||HOMEN;
 const CRUZ='<svg class="cruz" viewBox="0 0 24 24" role="img" aria-label="En memoria"><path fill="#ffc91f" d="M10 1h4v7h6v4h-6v11h-4V12H4V8h6z"/></svg>';
 const cfg=()=>S.pub?.cfg||{};
 const equipos=()=>lista(S.pub?.equipos).sort((a,b)=>(a.o||0)-(b.o||0));
@@ -465,7 +486,7 @@ function verEspera(){
  tic();relojes.push(setInterval(tic,250));
  let fi=0;const msjs=()=>[[cfg().aviso||base.cfg.aviso],...frasesP()],dice=()=>decir($('#esT'),msjs()[fi%=msjs().length]);dice();relojes.push(setInterval(()=>{fi++;dice()},6000));arranca();addEventListener('touchstart',arranca,{once:true,passive:true});
  const pintaE=()=>{if(!fi&&$('#esT').textContent!==(cfg().aviso||base.cfg.aviso))dice();
-  const gg=lista(S.pub?.gente||base.gente),filas=(equipos().length?equipos():Object.entries(base.equipos).map(([id,x])=>({id,...x}))).map(t=>`<b style="--c:${color(t.c)}">${esc(t.n)}</b>`+gg.filter(x=>x.e===t.id).map(x=>`<span>${x.est==='mem'?CRUZ:''}${esc(x.n)}</span>`).join('')).join('');pinta($('#cinta'),`<div>${filas}</div><div aria-hidden="true">${filas}</div>`);const q=equipos();pinta($('#compi'),(q.length?q:Object.values(base.equipos)).map(t=>`<span style="--c:${color(t.c)}">${esc(t.n)}</span>`).join(''))};
+  const gg=lista(S.pub?.gente||base.gente),filas=(equipos().length?equipos():Object.entries(base.equipos).map(([id,x])=>({id,...x}))).map(t=>`<b style="--c:${color(t.c)}">${esc(t.n)}</b>`+gg.filter(x=>x.e===t.id).map(x=>`<span>${x.est==='mem'?CRUZ:''}${esc(x.n)}</span>`).join('')).join('');const abre=homen().filter(x=>x.c).map(x=>`<span>${CRUZ}${esc(x.n)}</span>`).join('')+filas;pinta($('#cinta'),`<div>${abre}</div><div aria-hidden="true">${abre}</div>`);const q=equipos();pinta($('#compi'),(q.length?q:Object.values(base.equipos)).map(t=>`<span style="--c:${color(t.c)}">${esc(t.n)}</span>`).join(''))};
  pintaE();pintaE.cierra=()=>{relojes.forEach(clearInterval);R.classList.remove('vesp');scrollTo(0,0)};
  return pintaE;
 }
@@ -475,7 +496,7 @@ const pintaTrazos=(x,l)=>{const W=x.canvas.width,k=W/1000;x.clearRect(0,0,W,x.ca
 /* ================= PROYECTOR ================= */
 function verPantalla(){
  const cols=COLPIC;
- $('#app').innerHTML=`<div class="pant">${picado()}${nieve()}<canvas id="fw"></canvas><div id="esc"></div><canvas id="cv"></canvas>${previa||ac?'':'<button class="sonido" id="son">Pantalla completa y sonido</button>'}</div>`;
+ $('#app').innerHTML=`<div class="pant">${picado()}${nieve()}<canvas id="fw"></canvas><div id="esc"></div><div id="pop"></div><canvas id="cv"></canvas>${previa||ac?'':'<button class="sonido" id="son">Pantalla completa y sonido</button>'}</div>`;
  /* sonido */
  const nota=(f,t=0,d=.15,v=.2,tipo='triangle')=>{if(!ac)return;const o=ac.createOscillator(),g=ac.createGain(),a=ac.currentTime+t;o.type=tipo;o.frequency.value=f;g.gain.setValueAtTime(v,a);g.gain.exponentialRampToValueAtTime(.001,a+d);o.connect(g).connect(ac.destination);o.start(a);o.stop(a+d)};
  const fanfarria=()=>[523,659,784,1047,784,1047].forEach((f,i)=>nota(f,i*.13,.35));
@@ -508,10 +529,26 @@ function verPantalla(){
    f.style.cssText=`top:${i*alto}%;height:${alto*.84}%;--c:${a.c}`;$('.lug',f).textContent=a.l;$('.nom',f).textContent=a.n;$('.pts',f).textContent=a.p.toLocaleString('es-MX');$('.bar',f).style.width=Math.max(0,a.p/tope*100)+'%'})};
  const qr=()=>{const u=liga();if(!u||typeof qrcode==='undefined'||!CONFIG)return`<div class="qr"><b>Modo ensayo</b><small>Aquí saldrá el código QR para que todos entren con su celular.</small></div>`;const q=qrcode(0,'M');q.addData(u);q.make();return`<div class="qr">${q.createSvgTag({cellSize:4,margin:0,scalable:true})}<b style="margin-top:.5em">Escanea y entra</b><small>${esc(u.replace(/^https?:\/\//,''))}</small></div>`};
 
+ /* --- muro de fotos --- */
+ const IM={},PE={};
+ const fsrc=f=>{const k=f.id+'.'+f.t;if(IM[k])return IM[k];if(!PE[k]){PE[k]=1;Red.leer('fotosimg/'+f.id).then(v=>{if(!JPG.test(v||''))return;IM[k]=v;document.querySelectorAll('[data-f]').forEach(i=>{if(i.dataset.f===k)i.src=v})}).catch(()=>{delete PE[k]})}return JPG.test(f.m)?f.m:''};
+ const fimg=f=>`<img data-f="${esc(f.id+'.'+f.t)}" src="${fsrc(f)}" alt="">`,GIR=[-4,3,-2,5,-3,4,-5,2,-3,3];
+ const grande=(f,r)=>`<div class="pola grande" style="--r:${r}deg">${fimg(f)}<b>La mandó ${esc(quienF(f))}</b><p>${esc(f.x||'')}</p></div>`;
+ let eA='',eD=0;
+ const muroK=()=>{const P=S.pub,e=P.escena,n=Red.now(),F=fotosV(),pg=Math.max(1,Math.ceil(F.length/10));if(e!==eA){eA=e;eD=n}const z=e==='abrazos'&&P.abrazo?.paso==='fot'?P.abrazo:e==='muro'?P.muro||{}:null;
+  if(z){const i=z.modo==='repaso'||e==='abrazos'?Math.max(0,Math.floor((n-(z.ini||0))/durR(F.length))):1e9;return i<F.length?{r:i,F}:{p:Math.floor(n/12000)%pg,F}}
+  if((e==='pausa'||e==='bienvenida'&&Math.abs(n-cfg().fecha)>90000)&&F.length>2&&n-eD>25000){const s=n/1000%60;if(s<20)return{p:(2*Math.floor(n/60000)+(s>=10?1:0))%pg,F,e}}return null};
+ const pintaMuro=m=>{if(m.r!=null){const f=m.F[m.r];base('mr'+f.id+f.t,'',grande(f,GIR[m.r%10]/2));m.F.slice(m.r+1,m.r+4).forEach(fsrc);return}
+  const l=[...m.F].reverse().slice(m.p*10,m.p*10+10);if(!l.length)return base('m0','','<h1 style="font-size:calc(var(--u)*7.500)">Muro de fotos</h1><div class="ins">Manda la tuya desde tu celular y sale aquí con tu nombre.</div>');
+  base('mu'+(m.e||'')+l.map(f=>f.id+f.t).join(),'',`<div class="mcab"><h1>${S.pub.escena==='abrazos'?'Así estuvo la noche':'Así va la noche'}</h1>${m.e==='pausa'?'<div class="reloj" data-timer></div>':S.pub.escena==='abrazos'?'':'<span>Manda la tuya desde tu celular</span>'}</div><div class="muro">${l.map((f,i)=>`<div class="pola" style="--r:${GIR[i]}deg;animation-delay:${i*90}ms">${fimg(f)}<b>${esc(quienF(f))}</b></div>`).join('')}</div>`)};
+ let mK='',pK='';const fotoTic=()=>{const m=muroK(),k=m?JSON.stringify([m.r,m.p,m.e]):'';if(k!==mK){mK=k;pintaTodo()}
+  const c=S.pub.foto,n=Red.now(),f=c&&n<c.fin&&DEM[S.pub.escena]!=null&&fotosV().find(x=>x.id===c.id),pk=f?f.id+f.t:'';if(pk!==pK){pK=pk;const d=$('#pop');d.innerHTML=f?grande(f,-2):'';if(f)[784,1047,1319].forEach((x,i)=>nota(x,i*.09,.35))}};
+ Red.on('fotos',v=>{S.fotos=v||{};fotosV().filter(f=>!f.v).slice(0,6).forEach(fsrc);if(S.pub&&muroK())pintaTodo()},()=>{});
  function pintaTodo(){
   if(!S.pub)return base('nada','','<h1>Abre primero el panel para empezar</h1>');
-  const P=S.pub,c=cfg(),e=P.escena,q=P.quiz||{},J=jugs(),L=J.filter(j=>j.cel),chips=enMemoria().map(j=>`<span class="mem">${CRUZ}${esc(j.n)}</span>`).join('')+L.map(j=>`<span style="--c:${colJ(j.id)}">${esc(j.n)}</span>`).join('');$('.pant').classList.toggle('calma',e==='abrazos');$('.pant').classList.toggle('noche',e==='cuenta'||e==='anuevo');if(e!=='cuenta')cohetes(e==='anuevo');
-  if(e==='bienvenida'){
+  const P=S.pub,c=cfg(),e=P.escena,q=P.quiz||{},J=jugs(),L=J.filter(j=>j.cel),chips=enMemoria().map(j=>`<span class="mem">${CRUZ}${esc(j.n)}</span>`).join('')+L.map(j=>`<span style="--c:${colJ(j.id)}">${esc(j.n)}</span>`).join('');const des=e==='abrazos'&&P.abrazo?.paso==='deseo',cum=des&&Red.now()>=P.abrazo.fin,pc=$('.pant').classList,mu=muroK();pc.toggle('calma',!!mu||e==='abrazos'&&!des);pc.toggle('noche',e==='cuenta'||e==='anuevo'||des);pc.toggle('deseo',des&&!cum);if(e!=='cuenta')cohetes(e==='anuevo'||cum);
+  if(mu)pintaMuro(mu);
+  else if(e==='bienvenida'){
    base('bv','bienv',`<div class="iz"><h1 id="tit"></h1><div class="sub" id="subt"></div><div class="reloj" data-cuenta></div><div class="uvas" id="uv">${'<i></i>'.repeat(12)}</div><div class="frz" id="frz"></div><div class="gente" id="gen"></div></div><div id="qr"></div>`)&&frz();
    $('#tit').textContent=c.titulo;$('#subt').textContent=c.nombre+(L.length?` · ${L.length} de ${J.length} ya entraron`:'');
    pinta($('#gen'),chips);pinta($('#qr'),qr());
@@ -542,8 +579,11 @@ function verPantalla(){
      if(Red.now()-z.ts>6000||l.length<2){el.textContent=z.n;fr.classList.add('ya')}
      else{const gira=()=>{if(clave!==k)return;if(i>18)return fin();el.textContent=l[Math.floor(Math.random()*l.length)];nota(330,0,.08,.05,'sine');setTimeout(gira,70+i*i*.6);i++};gira()}}
     const fr=$('.frase',E);if(fr.textContent!==z.f)fr.textContent=z.f}
-   else if(z.paso==='mem'){const M=enMemoria();if(base('azm'+z.id,'abz',cora+'<svg class="vela" viewBox="0 0 120 200" aria-hidden="true"><circle cx="60" cy="50" r="50" fill="#ffc91f" opacity=".18"/><path class="fl" fill="#ff6b1a" d="M60 10q26 34 18 54-6 14-18 14T42 64Q34 44 60 10z"/><path class="fl" fill="#ffe58a" d="M60 40q12 16 8 27-3 7-8 7t-8-7q-4-11 8-27z"/><path d="M60 72v16" stroke="#2b0719" stroke-width="4"/><path fill="#fff" d="M36 86h48v110H36z"/><path fill="#e9d8df" d="M70 86h14v110H70z"/><path fill="#ffc91f" d="M56 112h8v12h11v8H64v30h-8v-30H45v-8h11z"/></svg><div class="quien"></div><div class="frase ya"></div>')){[262,330,392].forEach((f,x)=>nota(f,x*.5,2.5,.1,'sine'))}
-    $('.quien',E).textContent=M.map(x=>x.n).join(' · ');$('.frase',E).textContent='Siempre en nuestro corazón. Este abrazo también es para ti.'}
+   else if(z.paso==='mem'){const M=homen()[z.hi||0]||HOMEN[0];if(base('azm'+z.id,'abz',cora+'<svg class="vela" viewBox="0 0 120 200" aria-hidden="true"><circle cx="60" cy="50" r="50" fill="#ffc91f" opacity=".18"/><path class="fl" fill="#ff6b1a" d="M60 10q26 34 18 54-6 14-18 14T42 64Q34 44 60 10z"/><path class="fl" fill="#ffe58a" d="M60 40q12 16 8 27-3 7-8 7t-8-7q-4-11 8-27z"/><path d="M60 72v16" stroke="#2b0719" stroke-width="4"/><path fill="#fff" d="M36 86h48v110H36z"/><path fill="#e9d8df" d="M70 86h14v110H70z"/><path fill="#ffc91f" d="M56 112h8v12h11v8H64v30h-8v-30H45v-8h11z"/></svg><div class="quien"></div><div class="frase ya"></div>')){[262,330,392].forEach((f,x)=>nota(f,x*.5,2.5,.1,'sine'))}
+    $('.quien',E).textContent=M.n;$('.frase',E).textContent=M.t}
+   else if(z.paso==='gra')base('azp'+z.id,'abz',cora+`<div class="cierre">${String(c.cierre||inicio().pub.cfg.cierre).split('\n').filter(x=>x.trim()).map((x,i)=>`<p style="animation-delay:${.4+i*4}s">${esc(x)}</p>`).join('')}</div>`);
+   else if(z.paso==='deseo'&&!cum){if(base('azd'+z.id,'abz',`<div class="cielo" aria-hidden="true">${Array.from({length:80},(_,i)=>`<i style="left:${Math.abs(Math.sin(i*12.989)*43758.5)%100}%;top:${Math.abs(Math.sin(i*78.233)*12543.1)%100}%;width:${2+i*7%4}px;height:${2+i*7%4}px;animation-delay:${-(i*.370)%3}s;opacity:.8"></i>`).join('')}</div><h1 class="dtx" style="font-size:calc(var(--u)*5.500)">Cierren los ojos y pidan un deseo</h1><svg class="estr" id="estr" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="55" fill="none" stroke="#ffffff22" stroke-width="2.500"/><circle id="aro" cx="60" cy="60" r="55" fill="none" stroke="#ffd766" stroke-width="2.500" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 60 60)"/><path fill="#ffd766" d="M60 22l10.500 24.500 26.500 2.500-20 17.500 6 26L60 79 37 92.500l6-26L23 49l26.500-2.500z"/></svg><div class="frase ya dtx">Un minuto de silencio para el 2027</div>`)){nota(396,0,4,.14,'sine');nota(594,.05,4,.07,'sine')}}
+   else if(z.paso==='deseo'){if(base('azc'+z.id,'abz','<h1 style="font-size:calc(var(--u)*8)">Que se cumpla</h1><div class="frase ya">¡Feliz 2027, familia Montero!</div>')){nota(396,0,3,.14,'sine');setTimeout(fanfarria,900)}}
    else if(z.paso==='fin'&&z.modo==='gracias'){if(base('azg'+z.id,'abz',cora+'<h1 style="font-size:calc(var(--u)*7.500)">Gracias, familia</h1><div class="frase ya">Por estar, por venir y por querernos como somos.</div>')){confeti(160);fanfarria()}}
    else if(z.paso==='fin'){if(base('azfin'+z.id,'abz',cora+'<h1 style="font-size:calc(var(--u)*5.5)">Ahora todos juntos</h1>'+video()+'<div class="frase ya" style="font-size:calc(var(--u)*2.300)">Un solo abrazo, de toda la familia. Gracias por este año, y que el 2027 nos vuelva a reunir.</div>')){arranca();confeti(260);fanfarria()}}
    else if(z.modo==='gracias')base('azgi','abz',cora+'<h1 style="font-size:calc(var(--u)*7.500)">Un momento para dar gracias</h1><div class="frase ya">Sale un nombre al azar, y esa persona le da las gracias a alguien de aquí. Con sus palabras y mirándole a los ojos.</div>')
@@ -579,9 +619,10 @@ function verPantalla(){
   pon('#vk',j?String(Math.max(0,s)):'');pon('#bk',j?mmss(q):'');pon('#dk',j?(f>0?String(s):mmss(q)):'');pon('#dt',z.fase==='rev'?'¡Llegaron!':f>0?'¿Listos?':q>0?'¡Toquen, toquen!':'¡Alto!');
   if(z.tipo==='dedos'){const m=Math.max(1,...Object.values(z.av||{})),a=z.fase==='rev'?1:Math.max(0,Math.min(1,(n-z.ini)/(z.fin-z.ini)));document.querySelectorAll('.pista2>div').forEach(d=>{$('.car',d).style.left=((z.av?.[d.dataset.f]||0)/m*a*85)+'%'})}
   const k=z.id+z.fase+(f>0)+s;if(k!==palS){const an=palS;palS=k;if(!j)return;if(z.tipo==='dedos'&&f>0)nota(440,0,.15);else if(z.tipo==='dedos'&&an===z.id+'juegatrue1')nota(990,0,.6,.3);else if(q>0&&s<=5)nota(600,0,.1);else if(s===0)nota(180,0,.8,.3,'sawtooth')}};
+ const deseo=()=>{const z=S.pub.abrazo;if(S.pub.escena!=='abrazos'||z?.paso!=='deseo')return;const n=Red.now(),a=$('#aro');if(n>=z.fin){if(a)pintaTodo();return}if(!a)return;const q=Math.max(0,Math.min(1,(n-z.ini)/(z.fin-z.ini)));a.setAttribute('stroke-dasharray',q*100+' 100');$('#estr').style.setProperty('--p',q);const b=n-z.ini>9000&&z.fin-n>1500;E.querySelectorAll('.dtx').forEach(x=>x.classList.toggle('baja_',b))};
  let seg=null;
  setInterval(()=>{ // relojes
-  if(!S.pub)return;palabras();enVivo();const f=cfg().fecha-Red.now(),s=Math.ceil(f/1000);
+  if(!S.pub)return;palabras();enVivo();deseo();fotoTic();const f=cfg().fecha-Red.now(),s=Math.ceil(f/1000);
   for(const el of document.querySelectorAll('[data-cuenta]')){const g=el.dataset.cuenta==='g',h=Math.floor(s/3600),d=Math.floor(h/24),p=n=>String(n).padStart(2,'0');
    const t=s<=0?(g?'2027':'¡Ya es 2027!'):g&&s<=60?String(s):g&&s<3600?mmss(s*1000):(d>0?d+(d===1?' día ':' días '):'')+`${p(h%24)}:${p(Math.floor(s/60)%60)}:${p(s%60)}`;if(el.textContent!==t)el.textContent=t;if(g)el.classList.toggle('largo',!(s>0&&s<=60))}
   const cuh=$('#cuh'),ct=s<=0?'¡Feliz año nuevo!':'Para el 2027 faltan';if(cuh&&cuh.textContent!==ct)cuh.textContent=ct;
@@ -658,7 +699,27 @@ function verCelular(){
   if(f==='recoge'){if(!bv.fin){bv.fin=1;document.activeElement?.blur();if(!bv.b)manda().catch(()=>{});guarda()}return pinta(C,cab+'<div class="aviso"><span class="disp">¡Manos arriba!</span>Ya se guardó lo que escribiste.</div>')}
   const v=f==='tabla'?T.length:b.cat+1,t=ordPts(b.tot).find(x=>x.id===yo);
   pinta(C,cab+(f==='tabla'&&t?`<div class="aviso"><span class="disp">${t.l}° lugar</span>${t.p} puntos en Basta</div>`:'<div class="aviso">Mira la pantalla: ahí van saliendo las respuestas.</div>')+`<div class="mires">${T.map((x,i)=>{const q=b.res?.[i]?.[yo];return `<div><span><small>${esc(x)}</small>${esc(q?.t||'—')}</span><span>${i<v?'+'+Number(q?.p||0):''}</span></div>`}).join('')}</div>`)}
- function pinta4(){
+ /* --- mandar foto --- */
+ const CAM='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5l1.500-2h5L16 5h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><circle cx="12" cy="12.500" r="4.500" fill="var(--amar)"/><circle cx="12" cy="12.500" r="2.500" fill="currentColor"/></svg>';
+ const btF=()=>S.pub.fotosNo?'':`<button class="ir cam" id="fabre">${CAM}Mandar foto a la pantalla</button>`;
+ const FC=document.createElement('div');FC.className='fcel';FC.hidden=true;FC.style.display='none';document.body.append(FC);let fo=null;
+ const verF=()=>{const oc=!fo||['quiz','basta','vivo','abrazos','cuenta'].includes(S.pub?.escena);FC.style.display=oc?'none':'';FC.hidden=oc};
+ const hojaF=h=>{FC.innerHTML=`<div>${h}</div>`;FC.scrollTop=0;verF()};
+ const eligeF=(m='')=>{fo={paso:'elige'};hojaF(`<h1>Muro de fotos</h1><p>Tómate una foto y sale en la pantalla con tu nombre.</p><button class="ir" id="fcam">Tomar foto</button><button class="ir" id="fgal">Elegir de mi galería</button><button class="seg" id="fno">Cancelar</button><p role="alert">${esc(m)}</p>`)};
+ const abreF=cam=>{const i=document.createElement('input');i.type='file';i.accept='image/*';if(cam)i.setAttribute('capture','environment');i.style.display='none';document.body.append(i);i.onchange=()=>{const a=i.files[0];i.remove();if(a)leeF(a)};i.click()};
+ const leeF=a=>{const im=new Image(),u=URL.createObjectURL(a);im.onerror=()=>{URL.revokeObjectURL(u);eligeF('No se pudo abrir esa foto. Intenta con otra.')};im.onload=()=>{
+  const jpg=(max,q)=>{const k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(im.naturalWidth*k));c.height=Math.max(1,Math.round(im.naturalHeight*k));const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);return c.toDataURL('image/jpeg',q)};
+  let g='';for(const[m,q]of[[1280,.78],[1280,.6],[1024,.6],[800,.55],[600,.45]]){g=jpg(m,q);if(g.length<380000)break}
+  fo={paso:'lista',g,m:jpg(220,.6)};URL.revokeObjectURL(u);hojaF(`<h1>¿Te gusta?</h1><img src="${g}" alt="Tu foto"><input id="ftx" maxlength="40" autocomplete="off" placeholder="Escribe algo (opcional)" aria-label="Texto de la foto" enterkeyhint="done"><button class="ir" id="fok">Mandar a la pantalla</button><button class="seg" id="fotra">Elegir otra</button><button class="seg" id="fno">Cancelar</button><p role="alert" id="fav"></p>`)};im.src=u};
+ const mandaF=async()=>{const f=fo,b=$('#fok'),av=$('#fav'),x=$('#ftx').value.trim().slice(0,40);if(f.yendo)return;f.yendo=1;for(const e of FC.querySelectorAll('button,input'))e.disabled=true;b.textContent='Mandando…';const lento=setTimeout(()=>av.textContent='El internet está lento. No cierres esta página.',9000);
+  try{const ya=new Set(await Red.llaves('fotos',Red.uid+'_'));let i=0;while(ya.has(Red.uid+'_'+i))i++;if(i>99)throw Error('tope');const id=Red.uid+'_'+i;
+   await Red.up({['fotos/'+id]:{u:Red.uid,n:String(S.jug[Red.uid]?.n||S.gente[pidDe(Red.uid)]?.n||'Familia').slice(0,20),t:TS,m:f.m,...(x?{x}:{})},['fotosimg/'+id]:f.g});
+   clearTimeout(lento);if(fo!==f)return;fo={paso:'ya',id};hojaF(`<h1>¡Ya se mandó!</h1><img src="${f.m}" alt=""><p>${DEM[S.pub.escena]!=null?'Mira la pantalla: ahí va a salir con tu nombre.':'Sale en la pantalla en cuanto termine este juego.'}</p><button class="ir" id="fotra">Mandar otra</button><button class="seg" id="fquita">Quitar esta foto</button><button class="seg" id="fno">Listo</button><p role="alert" id="fav"></p>`)}
+  catch(e){clearTimeout(lento);f.yendo=0;if(fo!==f)return;for(const e of FC.querySelectorAll('button,input'))e.disabled=false;b.textContent='Mandar a la pantalla';av.textContent=S.pub.fotosNo?'Por ahora no se están recibiendo fotos.':e.message==='tope'?'Ya mandaste muchísimas fotos.':'No se pudo mandar. Revisa tu conexión e intenta otra vez.'}};
+ FC.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='fcam'||b.id==='fgal')abreF(b.id==='fcam');if(b.id==='fno'){fo=null;verF()}if(b.id==='fotra')eligeF();if(b.id==='fok')mandaF();
+  if(b.id==='fquita'){b.disabled=true;try{await Red.up({['fotos/'+fo.id]:null,['fotosimg/'+fo.id]:null});eligeF('Listo, ya se quitó.')}catch{b.disabled=false;$('#fav').textContent='No se pudo quitar. Intenta otra vez.'}}});
+ C.addEventListener('click',e=>{if(e.target.closest('#fabre'))eligeF()});
+ function pinta4(){verF();
   if(!S.pub)return pinta(C,'<h1>Ya casi empezamos</h1><p>Deja abierta esta página.</p>');
   const yo_=pidDe(Red.uid),y=S.gente[yo_],q=S.pub.quiz||{};
   if(!y||cambia||!S.pub.equipos?.[y.e]){
@@ -676,12 +737,13 @@ function verCelular(){
    return pinta(C,cab+`<div class="aviso"><span class="disp">${yo?yo.l+'° lugar':'Sigue atento'}</span>${yo?yo.p.toLocaleString('es-MX')+' puntos en la trivia':'Todavía puedes entrar en la próxima pregunta.'}</div>`)}
   if(S.pub.escena==='vivo'&&S.pub.vivo?.fase&&S.pub.vivo.fase!=='intro')return vivoCel(cab,S.pub.vivo,yo_);
   if(S.pub.escena==='basta'&&S.pub.basta?.modo==='cel')return bastaCel(cab,S.pub.basta,yo_);
-  if(S.pub.escena==='anuevo'||(S.pub.escena==='cuenta'&&Red.now()>=cfg().fecha))return pinta(C,cab+'<div class="aviso si"><span class="disp">¡Feliz 2027!</span>Suelta el cel y abraza a alguien.</div>');
-  if(S.pub.escena==='pausa')return pinta(C,cab+`<div class="aviso"><span class="disp">${esc(S.pub.pausa?.n||'Pausa')}</span>Ve por algo rico y pon a cargar tu cel. Mira en la pantalla cuánto falta.</div>`);
+  if(S.pub.escena==='anuevo'||(S.pub.escena==='cuenta'&&Red.now()>=cfg().fecha))return pinta(C,cab+'<div class="aviso si"><span class="disp">¡Feliz 2027!</span>Suelta el cel y abraza a alguien.</div>'+btF());
+  if(S.pub.escena==='pausa')return pinta(C,cab+`<div class="aviso"><span class="disp">${esc(S.pub.pausa?.n||'Pausa')}</span>Ve por algo rico y pon a cargar tu cel. Mira en la pantalla cuánto falta.</div>`+btF());
+  if(S.pub.escena==='abrazos'&&S.pub.abrazo?.paso==='deseo')return pinta(C,cab+'<div class="aviso"><span class="disp">Cierra los ojos</span>Pide tu deseo para el 2027. No se lo digas a nadie.</div>');
   if(S.pub.escena==='abrazos'){const z=S.pub.abrazo||{},falta=z.ts+4500-Red.now(),mia=z.paso==='turno'&&z.j===yo_;if(mia&&falta>0)setTimeout(pinta4,falta+50);
    return pinta(C,cab+(mia&&falta<=0?`<div class="aviso si"><span class="disp">¡Te toca!</span>Mira la pantalla: tienes ${z.modo==='gracias'?'unas gracias':'un abrazo'} que dar.</div>`:'<div class="aviso"><span class="disp">Guarda el celular</span>Este momento es para verse a los ojos.</div>'))}
   const te=ordEq().find(t=>t.id===y.e),tj=ordJu().find(t=>t.id===yo_);
-  pinta(C,cab+`<h1>¡Ya estás dentro!</h1><div class="aviso"><span class="disp">${te.p.toLocaleString('es-MX')}</span>puntos de ${esc(te.n)}, ${te.l}° lugar</div>${tj?.p?`<div class="aviso"><span class="disp">${tj.p}</span>puntos tuyos</div>`:''}<p>Deja esta página abierta. Cuando empiece la trivia, los botones aparecen solos.</p><button class="ir" id="cambiar">No soy yo, cambiar</button>`);
+  pinta(C,cab+`<h1>¡Ya estás dentro!</h1><div class="aviso"><span class="disp">${te.p.toLocaleString('es-MX')}</span>puntos de ${esc(te.n)}, ${te.l}° lugar</div>${tj?.p?`<div class="aviso"><span class="disp">${tj.p}</span>puntos tuyos</div>`:''}<p>Deja esta página abierta. Cuando empiece la trivia, los botones aparecen solos.</p>${btF()}<button class="ir" id="cambiar">No soy yo, cambiar</button>`);
  }
  return pinta4;
 }
@@ -723,11 +785,12 @@ function verPanel(){
   else if(b.fase==='cuenta'&&n>=b.fin)up({'pub/basta/fase':'recoge'});
   else if(b.fase==='recoge'&&n>=b.fin+2500)up({'pub/basta/fase':'rev','pub/basta/cat':-1,'pub/basta/mal':null,...cuentaB(b,{},respB(b))})},250);
  /* --- juegos en vivo --- */
+ const vseg=()=>S.priv?.vseg||10;
  const conCel=()=>jugs().filter(j=>j.cel),uidDe=pid=>Object.keys(S.jug).filter(u=>pidDe(u)===pid).at(-1);
  const porPid=z=>{const o={};for(const[u,x]of Object.entries(S.vi?.[z.id]||{})){const id=pidDe(u);if(S.gente[id]&&(!o[id]||o[id].t<x.t))o[id]={...x,u}}return o};
  const nuevoV=(tipo,x,mas={})=>escena('vivo',{vivo:null,trazo:null,secreto:null,'pub/vivo':{id:nid(),tipo,fase:'juega',abierto:true,...x},...mas});
  let avU=0;setInterval(()=>{const z=S.pub?.vivo;if(S.pub?.escena!=='vivo'||z?.fase!=='juega')return;const n=Red.now(),R=porPid(z),N=Object.keys(R).length;
-  if(z.tipo==='voto'){if(n>=z.fin||(N&&N>=conCel().length)){const res={};for(const x of Object.values(R))if(S.gente[x.v])res[x.v]=(res[x.v]||0)+1;up({'pub/vivo/fase':'rev','pub/vivo/abierto':false,'pub/vivo/res':res,'pub/vivo/n':N})}else if(N!==(z.n||0))up({'pub/vivo/n':N})}
+  if(z.tipo==='voto'){if(n>=z.fin+600||(N&&N>=conCel().length)){const res={};for(const x of Object.values(R))if(S.gente[x.v])res[x.v]=(res[x.v]||0)+1;up({'pub/vivo/fase':'rev','pub/vivo/abierto':false,'pub/vivo/res':res,'pub/vivo/n':N})}else if(N!==(z.n||0))up({'pub/vivo/n':N})}
   if(z.tipo==='dedos'&&n>=z.ini){const g={};for(const[id,x]of Object.entries(R))(g[S.gente[id].e]??=[]).push(Math.min(400,+x.v||0));const av={};for(const[k,l]of Object.entries(g))av[k]=Math.round(l.reduce((a,b)=>a+b,0)/l.length*10)/10;
    if(n>=z.fin+1000)up({'pub/vivo/fase':'rev','pub/vivo/abierto':false,'pub/vivo/av':av,'pub/vivo/top':Object.entries(R).map(([id,x])=>({id,v:Math.min(400,+x.v||0)})).sort((a,b)=>b.v-a.v).slice(0,3)});else if(n-avU>350&&JSON.stringify(av)!==JSON.stringify(z.av||{})){avU=n;up({'pub/vivo/av':av})}}
   if(z.tipo==='dibuja'){const w=S.priv?.vivo?.w||'',ok=[...(z.ok||[])],k=limpia(w);for(const[id,x]of Object.entries(R).sort((a,b)=>a[1].t-b[1].t))if(id!==z.pid&&!ok.includes(id)&&k&&limpia(x.v)===k)ok.push(id);const o={};if(ok.length!==(z.ok||[]).length)o['pub/vivo/ok']=ok;if(N!==(z.n||0))o['pub/vivo/n']=N;
@@ -755,10 +818,18 @@ function verPanel(){
   if(q.fase==='leer'&&Red.now()>=q.abre){const t=Red.now();up({'pub/quiz/fase':'pregunta','pub/quiz/ini':t,'pub/quiz/fin':t+q.s*1000})}
   else if(q.fase==='pregunta'){const cel=jugs().filter(j=>j.cel).length;if(Red.now()>=q.fin+300||(cel&&n>=cel))revela();else if(n!==(q.n||0))up({'pub/quiz/n':n})}},250);
 
+ /* --- fotos: salen solas, una por una --- */
+ let fS='',fT=0,fN=0;setInterval(()=>{const p=S.pub;if(!p?.abierto)return;const n=Red.now(),e=p.escena;if(e!==fS){fS=e;fT=n;fN=0}const c=p.foto,d=DEM[e],si=d!=null&&!(e==='muro'&&p.muro?.modo==='repaso')&&!(e==='bienvenida'&&Math.abs(n-cfg().fecha)<9e4);if(c&&si&&n<c.fin&&fotosV().some(x=>x.id===c.id))return;
+  const l=si&&n-fT>=d&&!(e==='ranking'&&fN>2)?fotosV().filter(f=>!f.v):[];if(l.length){fN++;up({'pub/foto':{id:l[0].id,fin:n+(l.length>6?4500:7500)},[`fotos/${l[0].id}/v`]:true})}else if(c)up({'pub/foto':null})},300);
+ const crcT=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n>>>0});
+ const zip=ar=>{const te=new TextEncoder(),out=[],dir=[];let off=0;const w=(...v)=>{const b=new Uint8Array(v.reduce((a,[,n])=>a+n,0)),d=new DataView(b.buffer);let o=0;for(const[x,n]of v){n===2?d.setUint16(o,x,true):d.setUint32(o,x>>>0,true);o+=n}return b};
+  for(const{n,d,t}of ar){let c=~0;for(const x of d)c=crcT[(c^x)&255]^(c>>>8);c=~c>>>0;const nm=te.encode(n),q=new Date(t),h=q.getHours()<<11|q.getMinutes()<<5|q.getSeconds()>>1,f=q.getFullYear()-1980<<9|q.getMonth()+1<<5|q.getDate(),com=[[20,2],[2048,2],[0,2],[h,2],[f,2],[c,4],[d.length,4],[d.length,4],[nm.length,2],[0,2]];out.push(w([0x04034b50,4],...com),nm,d);dir.push(w([0x02014b50,4],[20,2],...com,[0,2],[0,2],[0,2],[0,4],[off,4]),nm);off+=30+nm.length+d.length}
+  const td=dir.reduce((a,x)=>a+x.length,0);return new Blob([...out,...dir,w([0x06054b50,4],[0,2],[0,2],[ar.length,2],[ar.length,2],[td,4],[off,4],[0,2])],{type:'application/zip'})};
+ let fBaja='';
  /* --- acciones --- */
  const A={
   tab:v=>{tab=v;for(const el of [$('#tA'),$('#tB')])pintado.delete(el)},
-  esc:v=>['voto','dedos','dibuja'].includes(v)?(tab='vivo',escena('vivo',S.pub.vivo?.tipo===v?{}:{'pub/vivo':{tipo:v,fase:'intro'}})):v==='basta'||v==='quien'?(tab='palabras',escena(v)):v==='abrazos'?(tab='abrazos',S.pub.abrazo?escena(v):A.zini('abrazos')):escena(v,v==='podio'||v==='mvp'?{'pub/podio':0}:{}),
+  esc:v=>['voto','dedos','dibuja'].includes(v)?(tab='vivo',escena('vivo',S.pub.vivo?.tipo===v?{}:{'pub/vivo':{tipo:v,fase:'intro'}})):v==='basta'||v==='quien'?(tab='palabras',escena(v)):v==='abrazos'?(tab='abrazos',S.pub.abrazo?escena(v):A.zini('abrazos')):v==='muro'?(tab='fotos',A.fmuro('muro')):escena(v,v==='podio'||v==='mvp'?{'pub/podio':0}:{}),
   abre:()=>escena('bienvenida'),cierra:()=>up({'pub/abierto':false}),
   vista:v=>escena('ranking',{'pub/cfg/vista':v}),
   abrir:()=>{const w=window.open(url('pantalla'),CONFIG?'_blank':'fiesta-pantalla','width=1280,height=720');if(!w)falla('el navegador bloqueó la ventana. Permite las ventanas emergentes.')},
@@ -784,7 +855,17 @@ function verPanel(){
    escena('abrazos',{'pub/abrazo':{id:nid(),paso:'turno',modo:z.modo||'abrazos',j:j.id,n:j.n,f,ts:Red.now(),lista:l.map(x=>x.n),hechos:{...(z.hechos||{}),[j.id]:true},usadas:[...(z.usadas||[]),f]}})},
   zfra:()=>{const z=S.pub.abrazo,f=frase(z);up({'pub/abrazo/f':f,'pub/abrazo/usadas':[...(z.usadas||[]),f]})},
   zfal:()=>up({'pub/abrazo/f':esGr()?'Dale las gracias a alguien a quien todavía no le hayan tocado esta noche':'Dale un abrazo a alguien que todavía no haya recibido uno esta noche'}),
-  zmem:()=>escena('abrazos',{'pub/abrazo/paso':'mem','pub/abrazo/id':nid()}),
+  zmem:i=>escena('abrazos',{'pub/abrazo/paso':'mem','pub/abrazo/hi':+i,'pub/abrazo/id':nid()}),
+  fmuro:m=>escena('muro',{'pub/muro':{modo:m||'muro',ini:Red.now()+800},'pub/foto':null}),
+  zfot:()=>escena('abrazos',{'pub/abrazo/paso':'fot','pub/abrazo/id':nid(),'pub/abrazo/ini':Red.now()+800}),
+  frec:()=>up({'pub/fotosNo':S.pub.fotosNo?null:true}),
+  foc:id=>S.fotos[id]&&up({[`fotos/${id}/o`]:true,...(S.pub.foto?.id===id?{'pub/foto':null}:{})}),
+  fre:id=>S.fotos[id]&&up({[`fotos/${id}/o`]:null}),
+  fbaja:async()=>{if(fBaja)return;const F=fotosV(),ar=[];try{for(const[i,f]of F.entries()){fBaja=`Juntando ${i+1} de ${F.length}…`;pide();const v=await Red.leer('fotosimg/'+f.id);if(!JPG.test(v||''))continue;ar.push({n:`${String(i+1).padStart(3,'0')} ${quienF(f).replace(/[\\/:*?"<>|]/g,'')}.jpg`,d:Uint8Array.from(atob(v.split(',')[1]),c=>c.charCodeAt(0)),t:f.t})}
+   const a=document.createElement('a');a.href=URL.createObjectURL(zip(ar));a.download='Fotos Primolimpiadas 2027.zip';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)}catch(e){falla('no se pudieron descargar las fotos. Intenta otra vez.')}fBaja='';pide()},
+  fborra:(v,b)=>{if(b.dataset.seguro)up({fotos:null,fotosimg:null,'pub/foto':null});else{b.dataset.seguro=1;b.textContent='¿Seguro? Se borran para siempre. Toca otra vez';return true}},
+  zgra:()=>escena('abrazos',{'pub/abrazo/paso':'gra','pub/abrazo/id':nid()}),zdes:()=>{const n=Red.now();escena('abrazos',{'pub/abrazo/paso':'deseo','pub/abrazo/id':nid(),'pub/abrazo/ini':n+3000,'pub/abrazo/fin':n+63000})},
+  hmas:()=>up({'pub/homenajes':[...homen(),{n:'Nombre',t:'Siempre en nuestro corazón.'}]}),hdel:i=>up({'pub/homenajes':homen().filter((_,k)=>k!=i)}),
   zfin:()=>escena('abrazos',{'pub/abrazo/paso':'fin','pub/abrazo/id':nid()}),
   zmas:()=>up({['priv/'+kfr()]:[esGr()?'Dale las gracias a la persona que ':'Dale un abrazo a la persona que ',...frases()]}),
   zdel:i=>up({['priv/'+kfr()]:frases().filter((_,k)=>k!=i)}),
@@ -798,7 +879,8 @@ function verPanel(){
   greset:()=>up({'priv/guion':null}),gorig:(v,b)=>{if(b.dataset.seguro)up({'priv/pasos':null});else{b.dataset.seguro=1;b.textContent='¿Seguro? Toca otra vez';return true}},
   fondo:v=>up({'pub/cfg/fondo':v}),
   bnueva:()=>{const b=S.pub.basta||{},l=pal().cats,c=unaDe(l,b.us),ls=[...'ABCDEFGLMNPRST'],t=unaDe(ls,b.ul),ini=Red.now()+3000;escena('basta',{'pub/basta':{id:nid(),modo:'voz',cat:c,letra:t,ini,fin:ini+bseg*1000,us:usadas(b.us,c,l),ul:usadas(b.ul,t,ls)}})},
-  vvoto:()=>{const l=pal().voto,f=vfr||unaDe(l,S.priv?.vusv);vfr='';nuevoV('voto',{frase:f,ini:Red.now(),fin:Red.now()+45000},{'priv/vusv':usadas(S.priv?.vusv,f,l)})},
+  vseg:v=>up({'priv/vseg':+v}),
+  vvoto:()=>{const l=pal().voto,f=vfr||unaDe(l,S.priv?.vusv);vfr='';nuevoV('voto',{frase:f,ini:Red.now(),fin:Red.now()+vseg()*1000},{'priv/vusv':usadas(S.priv?.vusv,f,l)})},
   vdedos:()=>{const i=Red.now()+4000;nuevoV('dedos',{ini:i,fin:i+15000})},
   vdib:()=>{const c=conCel();if(c.length<2)return falla('hacen falta al menos dos personas con celular.');const us=S.priv?.vart||[],pid=vart||unaDe(c.map(x=>x.id),us),u=uidDe(pid);if(!u)return falla('esa persona no tiene celular conectado.');vart='';const l=pal().dibuja,w=unaDe(l,S.priv?.vusd),n=Red.now();S.vw=w;
    const id=nid();escena('vivo',{vivo:null,trazo:null,secreto:{[u]:{id,w}},'pub/vivo':{id,tipo:'dibuja',fase:'juega',abierto:true,artista:u,pid,ini:n,fin:n+90000},'priv/vivo':{w},'priv/vusd':usadas(S.priv?.vusd,w,l),'priv/vart':usadas(us,pid,c)})},
@@ -838,11 +920,11 @@ function verPanel(){
       if(e.gente){G??={};e.gente.forEach((x,k)=>{x=typeof x==='string'?{n:x}:x;const n=String(x.n).slice(0,20),ya=lista(p0().gente).find(y=>y.n===n&&y.e===id);G[ya?.id||'p'+nid()+k]={n,e:id,...(['au','mem'].includes(x.est)?{est:x.est}:{})}})}});
      if(G){o['pub/gente']=G;act.slice(d.equipos.length).forEach(t=>o['pub/equipos/'+t.id]=null)}}
     if(!Object.keys(o).length)throw Error('no trae preguntas, juegos, abrazos ni equipos');up(o);jsonMsg='Listo, ya quedó cargado.'}catch(e){jsonMsg='No se pudo cargar: '+e.message}},
-  borra:(v,b)=>{if(b.dataset.seguro){up({'pub/movs':null,'pub/quiz':null,'pub/timer':null,'pub/juego':null,'pub/podio':null,'pub/sorteo':null,'pub/abrazo':null,'pub/basta':null,'pub/quien':null,'pub/vivo':null,'priv/guion':null,'pub/pausa':null,basta:null,vivo:null,trazo:null,secreto:null,resp:null,'pub/escena':'bienvenida',...(v==='todo'?{jugadores:null}:{})})}else{b.dataset.seguro=1;b.textContent='¿Seguro? Toca otra vez';return true}}
+  borra:(v,b)=>{if(b.dataset.seguro){up({'pub/movs':null,'pub/quiz':null,'pub/timer':null,'pub/juego':null,'pub/podio':null,'pub/sorteo':null,'pub/abrazo':null,'pub/basta':null,'pub/quien':null,'pub/vivo':null,'pub/foto':null,'priv/guion':null,'pub/pausa':null,basta:null,vivo:null,trazo:null,secreto:null,resp:null,'pub/escena':'bienvenida',...(v==='todo'?{jugadores:null}:{})})}else{b.dataset.seguro=1;b.textContent='¿Seguro? Toca otra vez';return true}}
  };
  const otra=g=>{const w=S.pub.quien,n=Red.now();if(!w||n<w.ini||n>w.fin+1500)return;const l=pal().quien,x=unaDe(l,w.us);up({'pub/quien/w':x,'pub/quien/n':w.n+g,'pub/quien/us':usadas(w.us,x,l)})};
  /* --- guion de la noche --- */
- const TIPOS={bienvenida:'Bienvenida con QR',cuenta:'Cuenta regresiva',anuevo:'Año Nuevo con pirotecnia',dedos:'Carrera de dedos',voto:'¿Quién es más probable?',basta:'Basta en el celular',dibuja:'Dibuja y adivina',quien:'Adivina quién',quiz:'Trivia con celular',gracias:'Gracias',abrazos:'Abrazos para cerrar',pausa:'Pausa con reloj',ranking:'Ranking',podio:'Podio de familias',mvp:'Podio MVP'};
+ const TIPOS={bienvenida:'Bienvenida con QR',cuenta:'Cuenta regresiva',anuevo:'Año Nuevo con pirotecnia',dedos:'Carrera de dedos',voto:'¿Quién es más probable?',basta:'Basta en el celular',dibuja:'Dibuja y adivina',quien:'Adivina quién',quiz:'Trivia con celular',gracias:'Gracias',abrazos:'Abrazos para cerrar',pausa:'Pausa con reloj',ranking:'Ranking',muro:'Muro de fotos',podio:'Podio de familias',mvp:'Podio MVP'};
  const pasos=()=>S.priv?.pasos||inicio().priv.pasos,gi=()=>S.priv?.guion?.i??-1;
  const hora=h=>{const[a,b]=h.split(':').map(Number),f=cfg().fecha;return f+(a>=12?a-24:a)*36e5+b*6e4},hh=t=>{const d=new Date(t);return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
  const horario=()=>{let t=null;return pasos().map(x=>{const antes=t;t=x.h?hora(x.h):t??cfg().fecha;const o={...x,t0:t,choca:x.h&&antes!=null&&antes>t+6e4?Math.round((antes-t)/6e4):0};t+=x.m*6e4;return o})};
@@ -856,6 +938,7 @@ function verPanel(){
   else if(x.x==='gracias'||x.x==='abrazos'){up(g);A.zini(x.x);tab='abrazos'}
   else if(x.x==='podio'||x.x==='mvp')escena(x.x,{'pub/podio':0,...g});
   else if(x.x==='ranking')escena('ranking',{'pub/cfg/vista':'equipos',...g});
+  else if(x.x==='muro'){up(g);A.fmuro('muro')}
   else escena(x.x,g)};
  let gUlt=0;setInterval(()=>{const i=gi(),x=pasos()[i+1];if(i<0||!x||!S.pub?.abierto||!['cuenta','anuevo'].includes(x.x))return;const n=Red.now(),t=x.x==='anuevo'?cfg().fecha:x.h?hora(x.h):cfg().fecha-3e5;if(n>=t&&n-t<6e5&&n-gUlt>4000){gUlt=n;paso(i+1)}},500);
  setInterval(()=>{if(gi()>=0)pide()},15000);
@@ -868,6 +951,7 @@ function verPanel(){
   if(t==='az'){const a=[...frases()];a[i]=v.trim();up({['priv/'+kfr()]:a})}
   if(t==='vfr')vfr=v;if(t==='vart')vart=v;
   if(t==='gadd')gadd=v;if(t==='gp'){const a=structuredClone(pasos());if(c==='h'){if(v)a[i].h=v;else delete a[i].h}else a[i][c]=c==='m'?Math.max(1,+v||5):v;up({'priv/pasos':a})}
+  if(t==='hm'){const a=structuredClone(homen());a[i][c]=v.trim();up({'pub/homenajes':a})}
   if(t==='pal')up({['priv/palabras/'+i]:v.split('\n').map(x=>x.trim()).filter(Boolean)});
   if(t==='quien')quien=v;if(t==='cant')cant=Math.abs(+v)||10};
  let abajo=false,pend=null;
@@ -887,13 +971,14 @@ function verPanel(){
   const oo=e==='mvp'?ordJu():ordEq(),tie=oo.filter(x=>x.l===1).length>1&&oo[0].p>0;
   const H=horario(),g_=gi(),ac_=H[g_],sg=H[g_+1],real=S.priv?.guion?.t||0,atr=ac_&&Math.abs(real-ac_.t0)<4*36e5?Math.round((real-ac_.t0)/6e4):0,van=ac_?Math.max(0,Math.floor((Red.now()-real)/6e4)):0;
   const guia=`<div class="guia">${ac_?`<small>Paso ${g_+1} de ${H.length} · lleva ${van} de ${ac_.m} min${atr>4?` · empezó ${atr} min tarde`:atr<-4?` · empezó ${-atr} min antes`:''}</small><b>${esc(ac_.n)}</b>`:'<small>Guion de la noche</small><b>Todo listo para empezar</b>'}<div class="gr">${sg?bt('gsig',ac_?'Siguiente: '+esc(sg.n):'Empezar con: '+esc(sg.n),'pri'):'<span>Ese era el último paso.</span>'}${g_>0?bt('gant','Regresar uno','chico'):''}</div>${sg&&ac_&&['cuenta','anuevo'].includes(sg.x)?`<small>Cambia solo a las ${hh(sg.x==='anuevo'?cfg().fecha:sg.t0)}.</small>`:''}</div>`;
-  pone($('#vivo'),`${guia}${p.abierto?`<div class="gr">${bt('cierra','Volver a la página de espera','chico')}</div>`:`<div class="nota" style="color:var(--tinta);margin-top:14px">Ahorita todos ven el conteo y la dinámica. Al abrir la fiesta, sus pantallas cambian solas al juego.<div class="gr" style="margin-bottom:4px">${bt('abre','Abrir la fiesta','pri')}</div></div>`}<div class="gr">${bt('abrir','Abrir pantalla del proyector','am')}${bt('cel','Abrir celular de prueba')}</div>
-   <div class="escs">${[['bienvenida','Bienvenida'],['cuenta','Cuenta regresiva'],['juego','Juego'],['ranking','Ranking'],['quiz','Trivia'],['basta','Basta'],['quien','Adivina quién'],['voto','Más probable'],['dedos','Carrera de dedos'],['dibuja','Dibuja y adivina'],['podio','Podio de familias'],['mvp','Podio MVP'],['abrazos','Abrazos']].map(([k,t])=>pr('esc:'+k,t,p.abierto&&(e===k||(e==='vivo'&&p.vivo?.tipo===k)))).join('')}</div>
+  const fe=p.foto&&S.fotos[p.foto.id];
+  pone($('#vivo'),`${guia}${fe?`<div class="enp"><img src="${JPG.test(fe.m)?fe.m:''}" alt=""><span>En pantalla: foto de <b>${esc(quienF(fe))}</b></span>${bt('foc:'+esc(p.foto.id),'Quitar','chico')}</div>`:''}${p.abierto?`<div class="gr">${bt('cierra','Volver a la página de espera','chico')}</div>`:`<div class="nota" style="color:var(--tinta);margin-top:14px">Ahorita todos ven el conteo y la dinámica. Al abrir la fiesta, sus pantallas cambian solas al juego.<div class="gr" style="margin-bottom:4px">${bt('abre','Abrir la fiesta','pri')}</div></div>`}<div class="gr">${bt('abrir','Abrir pantalla del proyector','am')}${bt('cel','Abrir celular de prueba')}</div>
+   <div class="escs">${[['bienvenida','Bienvenida'],['cuenta','Cuenta regresiva'],['juego','Juego'],['ranking','Ranking'],['quiz','Trivia'],['basta','Basta'],['quien','Adivina quién'],['voto','Más probable'],['dedos','Carrera de dedos'],['dibuja','Dibuja y adivina'],['podio','Podio de familias'],['mvp','Podio MVP'],['muro','Muro de fotos'],['abrazos','Abrazos']].map(([k,t])=>pr('esc:'+k,t,p.abierto&&(e===k||(e==='vivo'&&p.vivo?.tipo===k)))).join('')}</div>
    ${e==='ranking'?`<div class="gr">${pr('vista:equipos','Por familias',c.vista!=='jugadores')}${pr('vista:jugadores','Individual',c.vista==='jugadores')}</div>`:''}
    ${e==='podio'||e==='mvp'?`<div class="gr">${bt('podio',['Revelar 3er lugar','Revelar 2do lugar',e==='mvp'?'Revelar al MVP':'Revelar a la campeona','Ya se reveló todo'][p.podio||0],'am',(p.podio||0)>2?'disabled':'')}${tie?'<span>Ojo: hay empate en primer lugar.</span>':''}</div>`:''}
    ${e==='juego'?`<div class="gr">${bt('tini','Iniciar tiempo','am',p.timer?'':'disabled')}${bt('tpau','Pausar','',p.timer?.fin?'':'disabled')}${[30,60,90,180].map(s=>bt('tset:'+s,mmss(s*1000))).join('')}</div>`:''}
    <div class="gr"><b>Sorteo:</b>${bt('sorteo:primo','Una persona')}${bt('sorteo:equipo','Una familia')}${bt('sorteo:duelo','Duelo')}</div>`);
-  pinta($('#tabs'),[['guion','Guion'],['puntos','Puntos'],['juegos','Juegos'],['trivia','Trivia'],['palabras','Basta y adivina'],['vivo','Más con celular'],['abrazos','Abrazos y gracias'],['gente','Familia'],['ajustes','Ajustes']].map(([k,t])=>`<button role="tab" data-a="tab:${k}" aria-selected="${tab===k}">${t}</button>`).join(''));
+  pinta($('#tabs'),[['guion','Guion'],['puntos','Puntos'],['juegos','Juegos'],['trivia','Trivia'],['palabras','Basta y adivina'],['vivo','Más con celular'],['fotos','Fotos'],['abrazos','Abrazos y gracias'],['gente','Familia'],['ajustes','Ajustes']].map(([k,t])=>`<button role="tab" data-a="tab:${k}" aria-selected="${tab===k}">${t}</button>`).join(''));
   let a='',b='';
   if(tab==='puntos'){const t=totales();
    a=`<h2>${esc(p.juego?.n||'Reparte puntos')}</h2><p>Toca las familias en el orden en que quedaron. Se reparten ${esc((c.lugares||[]).join(', '))} puntos.</p>
@@ -916,7 +1001,7 @@ function verPanel(){
    a=`<h2>Guion de la noche</h2><p>Toca «Siguiente» en la columna izquierda y la pantalla cambia sola. «Ir» salta directo a un paso.</p>${H.filter(x=>x.choca).map(x=>`<p class="nota">Los juegos anteriores a «${esc(x.n)}» se pasan ${x.choca} min. Quita uno o bájale minutos.</p>`).join('')}`+H.map((x,i)=>`<div class="gpas ${i<g_?'ya':i===g_?'act':''}"><b class="h">${hh(x.t0)}</b><span><b>${esc(x.n)}</b><small>${x.x==='juego'?'Juego físico':esc(TIPOS[x.x])}</small></span><span class="gr"><input type="number" min="1" max="600" data-c="gp,${i},m" value="${Number(x.m)}" aria-label="Minutos de ${esc(x.n)}"><small>min</small>${bt('gir:'+i,'Ir','chico')}${bt('gsub:'+i,'Subir','chico',i?'':'disabled')}${bt('gdel:'+i,'Quitar','chico')}</span></div>`).join('');
    b=`<h2>Agregar un paso</h2><p>Se agrega antes del podio; luego lo subes a donde quieras.</p><div class="ren"><select data-c="gadd" aria-label="Qué agregar"><option value="">Elige…</option><optgroup label="Con celular o pantalla">${Object.entries(TIPOS).map(([k,t])=>`<option value="${k}" ${gadd===k?'selected':''}>${esc(t)}</option>`).join('')}</optgroup><optgroup label="Juegos físicos">${[...new Set([...jgs(),...inicio().priv.juegos].map(j=>j.n))].filter(n=>!Object.values(TIPOS).includes(n)&&!['Basta en vivo','¿De quién es?'].includes(n)).map(n=>`<option value="juego:${esc(n)}" ${gadd==='juego:'+n?'selected':''}>${esc(n)}</option>`).join('')}</optgroup></select>${bt('gmas','Agregar','pri')}</div><div class="gr">${bt('greset','Volver al inicio del guion')}${bt('gorig','Restaurar el guion original')}</div>`}
   if(tab==='vivo'){const z=e==='vivo'?p.vivo||{}:{},j=z.fase==='juega',v_=z.fase==='rev',de=t=>z.tipo===t,dis=S.sinVivo?'disabled':'',ptos=(t)=>v_&&de(t)?bt('vpts',z.dado?'Puntos ya dados':'Dar puntos y ver ranking','am',z.dado?'disabled':''):'';
-   a=`${S.sinVivo?'<p class="nota">Falta actualizar las reglas de Firebase para estos juegos.</p>':''}<h2>¿Quién es más probable?</h2><div class="ren"><select data-c="vfr" aria-label="Frase"><option value="">Frase al azar</option>${pal().voto.map(f=>`<option ${vfr===f?'selected':''}>${esc(f)}</option>`).join('')}</select></div>${j&&de('voto')?`<p class="nota">${esc(z.frase)}<br>Votos: ${z.n||0} de ${conCel().length}</p>`:''}<div class="gr">${j&&de('voto')?bt('vfin','Cerrar votación','pri'):bt('vvoto',v_&&de('voto')?'Siguiente frase':'Lanzar votación','pri',dis)}${ptos('voto')}</div><p>El coronado recibe 20 puntos, si se los das.</p>
+   a=`${S.sinVivo?'<p class="nota">Falta actualizar las reglas de Firebase para estos juegos.</p>':''}<h2>¿Quién es más probable?</h2><div class="ren"><select data-c="vfr" aria-label="Frase"><option value="">Frase al azar</option>${pal().voto.map(f=>`<option ${vfr===f?'selected':''}>${esc(f)}</option>`).join('')}</select></div>${j&&de('voto')?`<p class="nota">${esc(z.frase)}<br>Votos: ${z.n||0} de ${conCel().length}</p>`:''}<div class="gr">${j&&de('voto')?bt('vfin','Cerrar votación','pri'):bt('vvoto',v_&&de('voto')?'Siguiente frase':'Lanzar votación','pri',dis)}${ptos('voto')}</div><div class="gr"><span>Tiempo para votar</span>${[5,10,20,45].map(x=>pr('vseg:'+x,x+' s',vseg()===x)).join('')}</div><p>El coronado recibe 20 puntos, si se los das.</p>
     <h2>Carrera de dedos</h2><p>15 segundos. Cuenta el promedio de toques por familia.</p><div class="gr">${bt('vdedos',v_&&de('dedos')?'Otra carrera':'Arrancar carrera','pri',j&&de('dedos')?'disabled':dis)}${ptos('dedos')}</div>
     <h2>Dibuja y adivina</h2><p>90 segundos. Los tres primeros ganan 30, 20 y 10; quien dibuja, 20 si alguien le atina.</p><div class="ren"><select data-c="vart" aria-label="Quién dibuja"><option value="">Quien dibuja: al azar</option>${abc(conCel()).map(x=>`<option value="${esc(x.id)}" ${vart===x.id?'selected':''}>${esc(x.n)}</option>`).join('')}</select></div>${j&&de('dibuja')?`<p class="nota">Dibuja ${esc(S.gente[z.pid]?.n)}: <b>${esc(S.priv?.vivo?.w)}</b>. Aciertos: ${(z.ok||[]).length}</p>`:''}<div class="gr">${j&&de('dibuja')?bt('vcam','Cambiar palabra')+bt('vfin','Terminar','pri'):bt('vdib',v_&&de('dibuja')?'Siguiente dibujante':'Empezar','pri',dis)}${ptos('dibuja')}</div>`;
    b=`<h2>Frases de «¿Quién es más probable?»</h2><p>Una por línea. Revísalas: que den risa, no pena.</p><textarea data-c="pal,voto" style="min-height:220px" aria-label="Frases">${esc(pal().voto.join('\n'))}</textarea><h2>Palabras para dibujar</h2><p>Una por línea.</p><textarea data-c="pal,dibuja" style="min-height:180px" aria-label="Palabras para dibujar">${esc(pal().dibuja.join('\n'))}</textarea>`}
@@ -933,9 +1018,14 @@ function verPanel(){
    b=`<h2>Temas de Basta en el celular</h2><p>Uno por línea, máximo 6.</p><textarea data-c="pal,basta" style="min-height:140px" aria-label="Temas del celular">${esc(pal().basta.join('\n'))}</textarea><h2>Temas de Basta en voz alta</h2><p>Uno por línea.</p><textarea data-c="pal,cats" style="min-height:170px" aria-label="Temas">${esc(pal().cats.join('\n'))}</textarea><h2>Palabras de Adivina quién</h2><p>Una por línea. Agrega dichos, lugares y personas de la familia.</p><textarea data-c="pal,quien" style="min-height:220px" aria-label="Palabras">${esc(pal().quien.join('\n'))}</textarea>`}
   if(tab==='abrazos'){const z=e==='abrazos'?p.abrazo||{}:{},n=J.length-faltan(z).length,t=z.paso==='turno';
    a=`<div class="gr">${pr('zini:abrazos','Abrazos',!esGr())}${pr('zini:gracias','Gracias',esGr())}</div><h2>${esGr()?'Gracias':'Abrazos para cerrar'}</h2><p>Sale una persona al azar y luego su frase. Nadie se repite y aquí no hay puntos.</p>${t?`<p class="nota"><b>${esc(z.n)}</b> (${n} de ${J.length})<br>${esc(z.f)}</p>`:''}
-    <div class="gr">${z.paso?'':bt('zini:abrazos','Mostrar introducción')}${n<J.length||!J.length?bt('zsig',t?'Siguiente persona':'Primera persona','pri'):''}${z.paso&&z.paso!=='fin'&&enMemoria().length?bt('zmem','Recordar a '+esc(enMemoria().map(x=>x.n).join(', ')),n>=J.length&&z.paso!=='mem'?'pri':''):''}${z.paso&&z.paso!=='fin'?bt('zfin',esGr()?'Cerrar el momento':'Abrazo de toda la familia',n>=J.length?'pri':''):''}${z.paso==='fin'?bt('zini:'+(esGr()?'gracias':'abrazos'),'Empezar otra vez'):''}</div>
+    <div class="gr">${z.paso?'':bt('zini:abrazos','Mostrar introducción')}${n<J.length||!J.length?bt('zsig',t?'Siguiente persona':'Primera persona','pri'):''}${z.paso?homen().map((h,i)=>bt('zmem:'+i,'Recordar a '+esc(h.n),(z.paso==='mem'?i===(z.hi||0)+1:z.paso==='turno'&&n>=J.length&&i===0)?'pri':'')).join(''):''}${z.paso&&fotosV().length?bt('zfot','Fotos de la noche',z.paso==='mem'&&(z.hi||0)>=homen().length-1?'pri':''):''}${z.paso?bt('zgra','Palabras de gracias',z.paso==='fot'||(!fotosV().length&&z.paso==='mem'&&(z.hi||0)>=homen().length-1)?'pri':'')+(z.paso!=='fin'?bt('zfin',esGr()?'Cerrar el momento':'Abrazo de toda la familia',z.paso==='gra'||(esGr()&&n>=J.length)?'pri':''):'')+bt('zdes','Pedir un deseo (1 min)',z.paso==='fin'&&!esGr()?'pri':''):''}${z.paso==='fin'?bt('zini:'+(esGr()?'gracias':'abrazos'),'Empezar otra vez'):''}</div>
     ${t?`<div class="gr">${bt('zfra','Cambiar frase')}${bt('zfal',esGr()?'Que agradezca a quien falta':'Que abrace a quien falta')}</div>`:''}`;
-   b=`<h2>Frases (${frases().length})</h2><p>Quita las que no vayan con tu familia y agrega las tuyas.</p>${bt('zmas','Agregar frase')}`+frases().map((f,i)=>`<div class="ren" style="margin-top:8px"><input data-c="az,${i}" value="${esc(f)}" aria-label="Frase ${i+1}">${bt('zdel:'+i,'Quitar','chico')}</div>`).join('')}
+   b=`<h2>Homenajes</h2><p>Salen en este orden, uno por uno, cuando tú los tocas.</p>${homen().map((h,i)=>`<div class="item"><div class="ren"><input data-c="hm,${i},n" value="${esc(h.n)}" aria-label="Nombre">${bt('hdel:'+i,'Quitar','chico')}</div><textarea data-c="hm,${i},t" aria-label="Frase">${esc(h.t)}</textarea></div>`).join('')}${bt('hmas','Agregar homenaje')}<h2>Palabras de gracias</h2><p>Cada línea aparece poco a poco. La primera va en grande.</p><textarea data-c="cfg,cierre" style="min-height:170px" aria-label="Palabras de gracias">${esc(c.cierre||inicio().pub.cfg.cierre)}</textarea><h2>Frases (${frases().length})</h2><p>Quita las que no vayan con tu familia y agrega las tuyas.</p>${bt('zmas','Agregar frase')}`+frases().map((f,i)=>`<div class="ren" style="margin-top:8px"><input data-c="az,${i}" value="${esc(f)}" aria-label="Frase ${i+1}">${bt('zdel:'+i,'Quitar','chico')}</div>`).join('')}
+  if(tab==='fotos'){const F=fotosV(),O=lista(S.fotos).filter(f=>f.o),esp=F.filter(f=>!f.v).length,it=f=>`<div class="${f.o?'oc':''}"><img src="${JPG.test(f.m)?f.m:''}" alt=""><span><b>${esc(quienF(f))}</b><small>${hh(f.t)}${f.o?'':f.v?' · ya salió':' · en espera'}</small>${f.x?esc(f.x):''}</span>${f.o?bt('fre:'+esc(f.id),'Regresar al muro','chico'):bt('foc:'+esc(f.id),'Quitar','chico')}</div>`;
+   a=`<h2>Muro de fotos</h2>${S.sinFotos?'<p class="nota">Falta actualizar las reglas de Firebase para recibir fotos.</p>':''}<p>Las fotos salen solas en la pantalla con el nombre de quien la mandó. Si llega una a medio juego, espera a que termine.</p><div class="gr">${bt('fmuro:muro','Ver el muro en la pantalla','pri')}${bt('fmuro:repaso','Repasar una por una','',F.length?'':'disabled')}</div>${esp?`<p>${esp} en espera de salir.</p>`:''}
+    <h2>Recibir fotos</h2><div class="gr">${bt('frec',p.fotosNo?'Volver a recibir fotos':'Dejar de recibir fotos')}</div>${p.fotosNo?'<p class="nota">Ahorita nadie puede mandar fotos.</p>':''}
+    <h2>Guardar el álbum</h2><p>Descárgalas al terminar la fiesta y luego bórralas de internet.</p><div class="gr">${bt('fbaja',fBaja||'Descargar todas','am',F.length&&!fBaja?'':'disabled')}${bt('fborra','Borrar todas','',F.length+O.length?'':'disabled')}</div>`;
+   b=`<h2>En el muro (${F.length})</h2><div class="fgr">${[...F].reverse().map(it).join('')||'<p>Todavía no llega ninguna.</p>'}</div>${O.length?`<h2>Las que quitaste (${O.length})</h2><div class="fgr">${O.map(it).join('')}</div>`:''}`}
   if(tab==='gente'){a=`<h2>Familias</h2>${equipos().map(t=>`<div class="ren"><input type="color" data-c="eq,${t.id},c" value="${color(t.c)}" aria-label="Color"><input data-c="eq,${t.id},n" value="${esc(t.n)}" maxlength="24" aria-label="Nombre">${bt('edel:'+t.id,'Quitar','chico')}</div>`).join('')}${bt('emas','Agregar familia')}`;
    const EST=[['','Juega'],['au','No vino'],['mem','En memoria']];
    b=`<h2>Personas (${J.length})</h2><p>Cada quien toca su nombre en su celular. Marca «No vino» a quien falte para que no salga en sorteos ni abrazos.</p><div class="ren"><input id="nuevoJ" placeholder="Nombre" maxlength="20" aria-label="Nombre"><select id="nuevoE" aria-label="Familia">${equipos().map(t=>`<option value="${esc(t.id)}">${esc(t.n)}</option>`).join('')}</select>${bt('jumas','Agregar','pri')}</div>`+equipos().map(t=>`<h2>${esc(t.n)}</h2>`+abc(lista(S.gente).filter(j=>j.e===t.id)).map(j=>`<div class="ren per"><input data-c="ju,${esc(j.id)},n" value="${esc(j.n)}" maxlength="20" aria-label="Nombre">${j.cel?'<small>con celular</small>':''}<select data-c="ju,${esc(j.id)},e" aria-label="Familia de ${esc(j.n)}">${equipos().map(x=>`<option value="${esc(x.id)}" ${x.id===j.e?'selected':''}>${esc(x.n)}</option>`).join('')}</select>${p.gente?.[j.id]?`<select data-c="ju,${esc(j.id)},est" aria-label="Estado de ${esc(j.n)}">${EST.map(([v,n])=>`<option value="${v}" ${(j.est||'')===v?'selected':''}>${n}</option>`).join('')}</select>`:''}${bt('judel:'+j.id,'Quitar','chico')}</div>`).join('')).join('')}
@@ -960,7 +1050,7 @@ addEventListener('hashchange',()=>location.reload());
   if(vista==='celular')Red.on('secreto/'+Red.uid,v=>{S.sec=v;pinta1()},()=>{});
   Red.on('jugadores',v=>{S.jug=v||{};juntar();pinta1()});
   if(vista==='panel')setTimeout(()=>{if(S.pub?.gente?.p408?.n==='Liuva')up({'pub/gente/p408/n':'Liuba'})},2500); // corrección de nombre
-  if(vista==='panel'){Red.on('priv',v=>{S.priv=v;pinta1()});Red.on('resp',v=>{S.resp=v||{};pinta1()});Red.on('basta',v=>{S.ba=v||{};pinta1()},()=>{S.sinBasta=true;pinta1()});Red.on('vivo',v=>{S.vi=v||{};pinta1()},()=>{S.sinVivo=true;pinta1()})}
+  if(vista==='panel'){Red.on('priv',v=>{S.priv=v;pinta1()});Red.on('resp',v=>{S.resp=v||{};pinta1()});Red.on('basta',v=>{S.ba=v||{};pinta1()},()=>{S.sinBasta=true;pinta1()});Red.on('vivo',v=>{S.vi=v||{};pinta1()},()=>{S.sinVivo=true;pinta1()});Red.on('fotos',v=>{S.fotos=v||{};pinta1()},()=>{S.sinFotos=true;pinta1()})}
   Red.on('pub',v=>{if(!v&&vista==='panel'&&!sembrado){sembrado=true;const d=inicio();up({pub:d.pub,priv:d.priv});return}S.pub=v;tema();juntar();pinta1()});
  }catch(e){console.error(e);if(espera)return setTimeout(()=>location.reload(),30000);$('#app').innerHTML='<p style="padding:24px"></p>';$('#app p').textContent='No se pudo conectar: '+(e.message||e)}
 })();
