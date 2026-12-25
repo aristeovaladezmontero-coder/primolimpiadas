@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>Primolimpiadas 2027</title>
 <script>
 /* ============================================================
@@ -163,7 +164,48 @@ const COLORES=['#e8890c','#00857b','#5b2bd0','#1d4fd8','#b3261e','#3f7d1f','#8a4
 const inicio=()=>({
  pub:{escena:'bienvenida',
   cfg:{titulo:'¡Feliz 2027!',nombre:'Primolimpiadas',fecha:new Date(2027,0,1).getTime(),url:'',vista:'equipos',lugares:[100,70,50,30,20,10]},
-  equipos:{f1:{n:'Familia 1',c:COLORES[0],o:1},f2:{n:'Familia 2',c:COLORES[1],o:2},f3:{n:'Familia 3',c:COLORES[2],o:3},f4:{n:'Familia 4',c:COLORES[3],o:4}}},
+  equipos:{
+   f1:{"n": "Valadez Montero", "c": "#e8890c", "o": 1},
+   f2:{"n": "Castillo Montero", "c": "#00857b", "o": 2},
+   f3:{"n": "Vázquez Montero", "c": "#5b2bd0", "o": 3},
+   f4:{"n": "Muñoz", "c": "#1d4fd8", "o": 4},
+   f5:{"n": "Balby", "c": "#b3261e", "o": 5}},
+  gente:{
+   p101:{"n": "Aristeo V", "e": "f1"},
+   p102:{"n": "Lorena M", "e": "f1"},
+   p103:{"n": "Aris", "e": "f1"},
+   p104:{"n": "Arturo", "e": "f1"},
+   p105:{"n": "Eva", "e": "f1"},
+   p106:{"n": "Gala", "e": "f1"},
+   p201:{"n": "Carlos CC", "e": "f2", "est": "mem"},
+   p202:{"n": "Carlitos", "e": "f2"},
+   p203:{"n": "Gladys", "e": "f2"},
+   p204:{"n": "Lalo", "e": "f2"},
+   p205:{"n": "Mayra", "e": "f2"},
+   p206:{"n": "Etienne", "e": "f2"},
+   p207:{"n": "Emma", "e": "f2"},
+   p208:{"n": "Hortensia M", "e": "f2"},
+   p301:{"n": "Ruth M", "e": "f3"},
+   p302:{"n": "Everth V", "e": "f3"},
+   p303:{"n": "Everth", "e": "f3"},
+   p304:{"n": "Andrea", "e": "f3"},
+   p305:{"n": "Israel", "e": "f3"},
+   p306:{"n": "Sebastián", "e": "f3"},
+   p307:{"n": "Axel", "e": "f3"},
+   p308:{"n": "André", "e": "f3"},
+   p309:{"n": "Carolina", "e": "f3"},
+   p310:{"n": "Perla", "e": "f3"},
+   p401:{"n": "Saeth M", "e": "f4"},
+   p402:{"n": "Adolfo M", "e": "f4"},
+   p403:{"n": "Carlos Mu", "e": "f4"},
+   p404:{"n": "Saeth Mu", "e": "f4"},
+   p405:{"n": "Efraín Mu", "e": "f4"},
+   p406:{"n": "Lu", "e": "f4"},
+   p407:{"n": "Said", "e": "f4"},
+   p408:{"n": "Liuva", "e": "f4"},
+   p501:{"n": "Balby M", "e": "f5"},
+   p502:{"n": "Pepín", "e": "f5"},
+   p503:{"n": "Gelly", "e": "f5"}}},
  priv:{
   juegos:[
    {n:'Torre de vasos',i:'Un representante por familia. Un minuto para armar la torre más alta con vasos; tiene que aguantar 3 segundos de pie.',s:60},
