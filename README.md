@@ -23,30 +23,32 @@ Mientras la fiesta no esté abierta, la pantalla y los celulares muestran el con
 1. Abre el **panel** en la compu y pon tu clave.
 2. Abre la **pantalla** en el proyector y toca **Pantalla completa y sonido**.
 3. En el panel, toca **Abrir la fiesta**. Ya puede escanear el QR toda la familia.
-4. Toca **Empezar con: Cena y registro** y sigue el guion con el botón **Siguiente**.
+4. Toca **Empezar** (Cena y registro) y avanza con el botón verde **Pasar a lo que sigue**.
 
 **Deja el panel abierto y a la vista toda la noche.** Es el que mueve los tiempos, las fotos y los juegos.
 
-## Dónde está cada cosa en el panel
+## Cómo se usa el panel
 
-| Pestaña | Para qué sirve |
+Arriba hay cuatro botones:
+
+| Botón | Para qué sirve |
 |---|---|
-| **Guion** | Los pasos de la noche con sus horarios |
+| **En vivo** | Lo que está en la pantalla ahora, con sus controles y nada más |
 | **Puntos** | Dar, quitar y deshacer puntos |
-| **Juegos** | Juegos físicos, instrucciones y reloj |
-| **Trivia** | Preguntas y fotos de «¿De quién es?» |
-| **Basta y adivina** | Basta en el celular o en voz alta, y Adivina quién |
-| **Más con celular** | ¿Quién es más probable?, Carrera de dedos, Dibuja y adivina |
 | **Fotos** | Quitar, descargar o borrar las fotos |
-| **Abrazos y gracias** | Homenajes, palabras de gracias y el deseo |
-| **Familia** | Lista de personas y quién no vino |
-| **Ajustes** | Colores, frases, fecha y empezar de cero |
+| **Preparar** | Todo lo que se edita antes: guion, juegos, preguntas, despedida, familia, buzón y ajustes |
+
+En **En vivo**, guíate por el color:
+
+- **Rojo:** lo que sigue dentro de la actividad en la que estás.
+- **Verde:** pasar a la siguiente actividad del guion.
+- **Cambiar a otra actividad:** para salirte del orden del guion.
 
 ## Al terminar
 
 1. **Fotos → Descargar todas**, para guardar el álbum.
 2. **Fotos → Borrar todas**, para quitarlas de internet.
-3. Toca **Volver a la página de espera**.
+3. En la columna izquierda, toca **Volver a la página de espera**.
 
 ## Actualizar la página
 
